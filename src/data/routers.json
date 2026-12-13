@@ -574,5 +574,234 @@
       "moonshotai/Kimi-K2.6",
       "nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B"
     ]
+  },
+  "DT-Router": {
+    "name": "DT-Router",
+    "affiliation": "Ant Digital Technologies",
+    "githubUrl": "https://github.com/antgroup/DTRouter",
+    "type": "closed-source",
+    "description": "Submitted by Ant Digital Technologies.",
+    "modelPool": [
+      "glm-5.3-flash",
+      "deepseek/deepseek-v4.1-flash",
+      "google/gemini-3.8-flash",
+      "inclusionai/ling-3.0-flash",
+      "gemini-3-flash-preview"
+    ]
+  },
+  "Krusch Cascade Router": {
+    "name": "Krusch Cascade Router",
+    "affiliation": "@kruschdev",
+    "githubUrl": "https://github.com/kruschdev",
+    "type": "open-source",
+    "description": "Submitted by @kruschdev.",
+    "modelPool": [
+      "deepseek/deepseek-v4-flash",
+      "google/gemini-3.1-flash-lite",
+      "deepseek/deepseek-v4-pro",
+      "Qwen/Qwen3-Coder-Next"
+    ]
+  },
+  "IQ Routing": {
+    "name": "IQ Routing",
+    "affiliation": "@George-Avila",
+    "githubUrl": "https://iq-routing.com",
+    "type": "closed-source",
+    "description": "Submitted by @George-Avila.",
+    "modelPool": [
+      "gemini-3-flash-preview",
+      "gemini-3.8-flash",
+      "gpt-5-nano",
+      "gpt-5.6-luna",
+      "gpt-5.6-terra"
+    ]
+  },
+  "Corealis Router": {
+    "name": "Corealis Router",
+    "affiliation": "Corealis Consulting AG",
+    "githubUrl": "https://corealis.ch",
+    "type": "closed-source",
+    "description": "Submitted by Corealis Consulting AG.",
+    "modelPool": [
+      "z-ai/glm-5.3@low",
+      "z-ai/glm-5.3@high",
+      "z-ai/glm-5.3-flash@default",
+      "deepseek/deepseek-v4.1-flash@low",
+      "deepseek/deepseek-v4.1-flash@high"
+    ]
+  },
+  "Liner Router": {
+    "name": "Liner Router",
+    "affiliation": "Liner",
+    "githubUrl": "https://platform.liner.com",
+    "type": "closed-source",
+    "description": "Submitted by Liner.",
+    "modelPool": [
+      "anthropic/claude-haiku-5.5",
+      "deepseek/deepseek-v4-flash",
+      "google/gemini-3-flash-preview",
+      "google/gemma-4-31b-it"
+    ]
+  },
+  "f-router": {
+    "name": "f-router",
+    "affiliation": "@ehanmire",
+    "githubUrl": "https://github.com/ehanmire",
+    "type": "closed-source",
+    "description": "Submitted by @ehanmire.",
+    "modelPool": [
+      "gpt-oss-20b",
+      "z-ai/glm-5.3-flash",
+      "openai/gpt-6-luna",
+      "deepseek/deepseek-v4.1-flash@high"
+    ]
+  },
+  "ATRouter": {
+    "name": "ATRouter",
+    "affiliation": "@Hyeon-kki",
+    "githubUrl": "https://github.com/Hyeon-kki",
+    "type": "closed-source",
+    "description": "Submitted by @Hyeon-kki.",
+    "modelPool": [
+      "google/gemma-4-31b-it",
+      "deepseek/deepseek-v4-flash",
+      "qwen/qwen3-235b-a22b-2507",
+      "gemini-3.8-flash"
+    ]
+  },
+  "AlpRouter": {
+    "name": "AlpRouter",
+    "affiliation": "@leopard627",
+    "githubUrl": "https://alprouter.com",
+    "type": "closed-source",
+    "description": "Submitted by @leopard627.",
+    "modelPool": [
+      "google/gemini-3.8-flash",
+      "anthropic/claude-haiku-5.5",
+      "google/gemini-3-flash-preview",
+      "google/gemini-3.1-flash-lite",
+      "qwen/qwen3-235b-a22b-2507"
+    ]
+  },
+  "Taek-Router": {
+    "name": "Taek-Router",
+    "affiliation": "@Develeste",
+    "githubUrl": "https://github.com/Develeste",
+    "type": "closed-source",
+    "description": "Submitted by @Develeste.",
+    "modelPool": [
+      "deepseek/deepseek-v4-flash",
+      "google/gemma-4-31b-it",
+      "google/gemini-3.7-flash"
+    ]
+  },
+  "Prakani Router 1.1": {
+    "name": "Prakani Router 1.1",
+    "affiliation": "Prakani Harness",
+    "githubUrl": "https://github.com/Prakani/prakani-router",
+    "type": "open-source",
+    "description": "Submitted by Prakani Harness.",
+    "modelPool": [
+      "typesafe/jev-1.14",
+      "deepseek/deepseek-v4-flash",
+      "google/gemma-4-31b-it",
+      "deepseek/deepseek-v4.1-flash",
+      "google/gemini-3.8-flash"
+    ]
+  },
+  "R2-Router": {
+    "name": "R2-Router",
+    "affiliation": "UCF",
+    "githubUrl": "https://arxiv.org/abs/2602.02823/",
+    "type": "open-source",
+    "description": "Submitted by UCF.",
+    "modelPool": [
+      "google/gemma-4-26b-a4b-it",
+      "google/gemma-4-31b-it",
+      "gpt-oss-20b",
+      "ibm-granite/granite-4.2-30b",
+      "nvidia/nemotron-3.5-lightning",
+      "openai/gpt-oss-120b"
+    ]
+  },
+  "AutoModelRouter": {
+    "name": "AutoModelRouter",
+    "affiliation": "KT",
+    "type": "closed-source",
+    "description": "Submitted by KT.",
+    "modelPool": [
+      "google/gemini-3.8-flash@low",
+      "google/gemini-3-flash-preview@none",
+      "tencent/hy4-flash"
+    ]
+  },
+  "f-router-v2": {
+    "name": "f-router-v2",
+    "affiliation": "@ehanmire",
+    "githubUrl": "https://github.com/ehanmire",
+    "type": "closed-source",
+    "description": "Submitted by @ehanmire.",
+    "modelPool": [
+      "google/gemini-3.8-flash",
+      "openai/gpt-6.1-sol",
+      "Qwen/Qwen3-Coder-Next"
+    ]
+  },
+  "OpenGateway og/auto": {
+    "name": "OpenGateway og/auto",
+    "affiliation": "Sionic AI",
+    "githubUrl": "https://opengateway.ai",
+    "type": "closed-source",
+    "description": "Submitted by Sionic AI.",
+    "modelPool": [
+      "google/gemini-3-flash-preview",
+      "google/gemini-3.1-flash-lite",
+      "google/gemini-3.8-flash",
+      "openai/gpt-6-luna",
+      "z-ai/glm-5.3-flash"
+    ]
+  },
+  "subin0-router": {
+    "name": "subin0-router",
+    "affiliation": "@subin0-kim",
+    "githubUrl": "https://github.com/subin0-kim",
+    "type": "closed-source",
+    "description": "Submitted by @subin0-kim.",
+    "modelPool": [
+      "inclusionai/ling-3.0-flash",
+      "google/gemma-4-31b-it",
+      "anthropic/claude-haiku-5.5",
+      "deepseek/deepseek-v4-flash@high",
+      "google/gemini-3.7-flash",
+      "google/gemini-3.7-flash@low"
+    ]
+  },
+  "Liner Router v2": {
+    "name": "Liner Router v2",
+    "affiliation": "Liner",
+    "githubUrl": "https://platform.liner.com",
+    "type": "closed-source",
+    "description": "Submitted by Liner.",
+    "modelPool": [
+      "deepseek/deepseek-v4-flash",
+      "deepseek/deepseek-v4-flash@high",
+      "google/gemini-3-flash-preview@minimal",
+      "google/gemini-3.8-flash@low",
+      "google/gemma-4-31b-it"
+    ]
+  },
+  "argrouter": {
+    "name": "argrouter",
+    "affiliation": "@Harunercul",
+    "githubUrl": "https://github.com/Harunercul/argrouter",
+    "type": "open-source",
+    "description": "Submitted by @Harunercul.",
+    "modelPool": [
+      "tencent/hy4-flash",
+      "google/gemini-3.7-flash@low",
+      "deepseek/deepseek-v4.1-flash-1017",
+      "anthropic/claude-haiku-5.5",
+      "google/gemini-3.7-flash@minimal"
+    ]
   }
 }

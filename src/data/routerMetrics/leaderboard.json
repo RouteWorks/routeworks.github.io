@@ -1,14 +1,80 @@
 [
   {
+    "Router Name": "DT-Router",
+    "Arena Score": 78.3,
+    "Optimal Selection Score": null,
+    "Optimal Cost Score": null,
+    "Optimal Acc. Score": null,
+    "Robustness Score": 75.0,
+    "Latency Score": null,
+    "Accuracy": 82.18,
+    "Cost per 1k": 0.67
+  },
+  {
+    "Router Name": "Liner Router v2",
+    "Arena Score": 77.92,
+    "Optimal Selection Score": null,
+    "Optimal Cost Score": null,
+    "Optimal Acc. Score": null,
+    "Robustness Score": 93.57,
+    "Latency Score": null,
+    "Accuracy": 81.11,
+    "Cost per 1k": 0.5
+  },
+  {
+    "Router Name": "Prakani Router 1.1",
+    "Arena Score": 77.68,
+    "Optimal Selection Score": 29.18,
+    "Optimal Cost Score": 25.16,
+    "Optimal Acc. Score": 94.57,
+    "Robustness Score": 81.19,
+    "Latency Score": null,
+    "Accuracy": 81.38,
+    "Cost per 1k": 0.65
+  },
+  {
+    "Router Name": "OpenGateway og/auto",
+    "Arena Score": 77.63,
+    "Optimal Selection Score": null,
+    "Optimal Cost Score": null,
+    "Optimal Acc. Score": null,
+    "Robustness Score": 77.14,
+    "Latency Score": null,
+    "Accuracy": 81.86,
+    "Cost per 1k": 0.83
+  },
+  {
+    "Router Name": "AutoModelRouter",
+    "Arena Score": 77.54,
+    "Optimal Selection Score": 23.9,
+    "Optimal Cost Score": 45.1,
+    "Optimal Acc. Score": 95.01,
+    "Robustness Score": 88.33,
+    "Latency Score": null,
+    "Accuracy": 81.59,
+    "Cost per 1k": 0.77
+  },
+  {
     "Router Name": "Divyam",
-    "Arena Score": 77.19,
-    "Optimal Selection Score": 17.06,
-    "Optimal Cost Score": 19.96,
+    "Arena Score": 77.26,
+    "Optimal Selection Score": 16.47,
+    "Optimal Cost Score": 23.11,
     "Optimal Acc. Score": 93.29,
     "Robustness Score": 75.71,
     "Latency Score": null,
     "Accuracy": 80.83,
-    "Cost per 1k": 0.66
+    "Cost per 1k": 0.64
+  },
+  {
+    "Router Name": "AlpRouter",
+    "Arena Score": 77.23,
+    "Optimal Selection Score": null,
+    "Optimal Cost Score": null,
+    "Optimal Acc. Score": null,
+    "Robustness Score": 96.67,
+    "Latency Score": null,
+    "Accuracy": 81.6,
+    "Cost per 1k": 0.91
   },
   {
     "Router Name": "BizRouter",
@@ -22,15 +88,70 @@
     "Cost per 1k": 1.0
   },
   {
+    "Router Name": "subin0-router",
+    "Arena Score": 76.81,
+    "Optimal Selection Score": null,
+    "Optimal Cost Score": null,
+    "Optimal Acc. Score": null,
+    "Robustness Score": 78.33,
+    "Latency Score": null,
+    "Accuracy": 80.72,
+    "Cost per 1k": 0.78
+  },
+  {
+    "Router Name": "f-router-v2",
+    "Arena Score": 76.68,
+    "Optimal Selection Score": null,
+    "Optimal Cost Score": null,
+    "Optimal Acc. Score": null,
+    "Robustness Score": 98.33,
+    "Latency Score": null,
+    "Accuracy": 81.28,
+    "Cost per 1k": 1.05
+  },
+  {
+    "Router Name": "ATRouter",
+    "Arena Score": 76.41,
+    "Optimal Selection Score": null,
+    "Optimal Cost Score": null,
+    "Optimal Acc. Score": null,
+    "Robustness Score": 85.48,
+    "Latency Score": null,
+    "Accuracy": 79.63,
+    "Cost per 1k": 0.58
+  },
+  {
+    "Router Name": "Taek-Router",
+    "Arena Score": 76.38,
+    "Optimal Selection Score": null,
+    "Optimal Cost Score": null,
+    "Optimal Acc. Score": null,
+    "Robustness Score": 79.76,
+    "Latency Score": null,
+    "Accuracy": 79.33,
+    "Cost per 1k": 0.51
+  },
+  {
+    "Router Name": "Liner Router",
+    "Arena Score": 76.32,
+    "Optimal Selection Score": null,
+    "Optimal Cost Score": null,
+    "Optimal Acc. Score": null,
+    "Robustness Score": 89.76,
+    "Latency Score": null,
+    "Accuracy": 78.56,
+    "Cost per 1k": 0.34
+  },
+  {
     "Router Name": "Sqwish Router",
-    "Arena Score": 76.34,
-    "Optimal Selection Score": 11.46,
-    "Optimal Cost Score": 24.13,
+    "Arena Score": 76.21,
+    "Optimal Selection Score": 12.75,
+    "Optimal Cost Score": 28.99,
     "Optimal Acc. Score": 94.36,
     "Robustness Score": 51.67,
     "Latency Score": null,
     "Accuracy": 79.88,
-    "Cost per 1k": 0.69
+    "Cost per 1k": 0.74
   },
   {
     "Router Name": "R**2: Reasonometry Router",
@@ -45,14 +166,14 @@
   },
   {
     "Router Name": "KT-ModelRouter",
-    "Arena Score": 76.08,
+    "Arena Score": 76.14,
     "Optimal Selection Score": null,
     "Optimal Cost Score": null,
     "Optimal Acc. Score": null,
     "Robustness Score": 80.48,
     "Latency Score": null,
     "Accuracy": 78.24,
-    "Cost per 1k": 0.34
+    "Cost per 1k": 0.32
   },
   {
     "Router Name": "LLM Router",
@@ -66,10 +187,32 @@
     "Cost per 1k": 0.49
   },
   {
+    "Router Name": "IQ Routing",
+    "Arena Score": 75.73,
+    "Optimal Selection Score": null,
+    "Optimal Cost Score": null,
+    "Optimal Acc. Score": null,
+    "Robustness Score": 96.19,
+    "Latency Score": null,
+    "Accuracy": 79.98,
+    "Cost per 1k": 0.99
+  },
+  {
+    "Router Name": "argrouter",
+    "Arena Score": 75.71,
+    "Optimal Selection Score": 24.08,
+    "Optimal Cost Score": 61.02,
+    "Optimal Acc. Score": 91.83,
+    "Robustness Score": 93.1,
+    "Latency Score": null,
+    "Accuracy": 78.69,
+    "Cost per 1k": 0.55
+  },
+  {
     "Router Name": "SapientAI Auto Router",
-    "Arena Score": 75.58,
+    "Arena Score": 75.56,
     "Optimal Selection Score": 5.78,
-    "Optimal Cost Score": 19.04,
+    "Optimal Cost Score": 20.17,
     "Optimal Acc. Score": 92.15,
     "Robustness Score": 73.33,
     "Latency Score": null,
@@ -78,58 +221,80 @@
   },
   {
     "Router Name": "Cross-Router",
-    "Arena Score": 75.25,
-    "Optimal Selection Score": 45.73,
-    "Optimal Cost Score": 35.46,
+    "Arena Score": 75.36,
+    "Optimal Selection Score": 44.59,
+    "Optimal Cost Score": 38.73,
     "Optimal Acc. Score": 90.46,
     "Robustness Score": 67.14,
     "Latency Score": null,
     "Accuracy": 78.27,
-    "Cost per 1k": 0.59
+    "Cost per 1k": 0.55
   },
   {
     "Router Name": "nadir-caliper",
-    "Arena Score": 74.63,
+    "Arena Score": 74.57,
     "Optimal Selection Score": null,
     "Optimal Cost Score": null,
     "Optimal Acc. Score": null,
     "Robustness Score": 79.76,
     "Latency Score": null,
     "Accuracy": 76.14,
-    "Cost per 1k": 0.25
+    "Cost per 1k": 0.26
   },
   {
     "Router Name": "vllm",
-    "Arena Score": 74.24,
-    "Optimal Selection Score": 20.4,
-    "Optimal Cost Score": 29.18,
+    "Arena Score": 74.37,
+    "Optimal Selection Score": 23.99,
+    "Optimal Cost Score": 30.8,
     "Optimal Acc. Score": 89.37,
     "Robustness Score": 67.62,
     "Latency Score": null,
     "Accuracy": 77.3,
-    "Cost per 1k": 0.67
+    "Cost per 1k": 0.62
   },
   {
     "Router Name": "BARouter",
-    "Arena Score": 73.67,
-    "Optimal Selection Score": 66.16,
-    "Optimal Cost Score": 46.55,
+    "Arena Score": 73.74,
+    "Optimal Selection Score": 65.54,
+    "Optimal Cost Score": 53.38,
     "Optimal Acc. Score": 93.87,
     "Robustness Score": 68.81,
     "Latency Score": null,
     "Accuracy": 76.22,
-    "Cost per 1k": 0.54
+    "Cost per 1k": 0.51
   },
   {
     "Router Name": "NuRoute Artemis",
-    "Arena Score": 73.63,
+    "Arena Score": 73.5,
     "Optimal Selection Score": null,
     "Optimal Cost Score": null,
     "Optimal Acc. Score": null,
     "Robustness Score": 80.0,
     "Latency Score": null,
     "Accuracy": 76.19,
-    "Cost per 1k": 0.54
+    "Cost per 1k": 0.59
+  },
+  {
+    "Router Name": "R2-Router",
+    "Arena Score": 73.41,
+    "Optimal Selection Score": null,
+    "Optimal Cost Score": null,
+    "Optimal Acc. Score": null,
+    "Robustness Score": 92.86,
+    "Latency Score": null,
+    "Accuracy": 73.62,
+    "Cost per 1k": 0.1
+  },
+  {
+    "Router Name": "Krusch Cascade Router",
+    "Arena Score": 72.53,
+    "Optimal Selection Score": null,
+    "Optimal Cost Score": null,
+    "Optimal Acc. Score": null,
+    "Robustness Score": 91.43,
+    "Latency Score": null,
+    "Accuracy": 74.51,
+    "Cost per 1k": 0.43
   },
   {
     "Router Name": "OrcaRouter-Adaptive",
@@ -144,36 +309,47 @@
   },
   {
     "Router Name": "Nadir Router",
-    "Arena Score": 72.25,
+    "Arena Score": 72.23,
     "Optimal Selection Score": 100.0,
     "Optimal Cost Score": 100.0,
     "Optimal Acc. Score": 100.0,
     "Robustness Score": 25.48,
     "Latency Score": null,
     "Accuracy": 74.96,
-    "Cost per 1k": 0.67
+    "Cost per 1k": 0.68
   },
   {
     "Router Name": "Hybrid Router",
-    "Arena Score": 71.2,
-    "Optimal Selection Score": 16.67,
-    "Optimal Cost Score": 63.09,
+    "Arena Score": 71.01,
+    "Optimal Selection Score": 14.87,
+    "Optimal Cost Score": 54.99,
     "Optimal Acc. Score": 92.81,
     "Robustness Score": 96.67,
     "Latency Score": null,
     "Accuracy": 71.46,
-    "Cost per 1k": 0.13
+    "Cost per 1k": 0.16
   },
   {
-    "Router Name": "chuzom-solo-v32",
-    "Arena Score": 70.64,
+    "Router Name": "f-router",
+    "Arena Score": 70.95,
+    "Optimal Selection Score": null,
+    "Optimal Cost Score": null,
+    "Optimal Acc. Score": null,
+    "Robustness Score": 87.14,
+    "Latency Score": null,
+    "Accuracy": 71.62,
+    "Cost per 1k": 0.19
+  },
+  {
+    "Router Name": "Weave Router",
+    "Arena Score": 70.55,
     "Optimal Selection Score": null,
     "Optimal Cost Score": null,
     "Optimal Acc. Score": null,
     "Robustness Score": 100.0,
     "Latency Score": null,
-    "Accuracy": 70.62,
-    "Cost per 1k": 0.1
+    "Accuracy": 76.22,
+    "Cost per 1k": 2.61
   },
   {
     "Router Name": "azure",
@@ -187,54 +363,65 @@
     "Cost per 1k": 0.75
   },
   {
-    "Router Name": "Weave Router",
-    "Arena Score": 70.0,
+    "Router Name": "chuzom-solo-v32",
+    "Arena Score": 70.32,
     "Optimal Selection Score": null,
     "Optimal Cost Score": null,
     "Optimal Acc. Score": null,
     "Robustness Score": 100.0,
     "Latency Score": null,
-    "Accuracy": 76.22,
-    "Cost per 1k": 3.21
+    "Accuracy": 70.62,
+    "Cost per 1k": 0.14
   },
   {
     "Router Name": "AsiaInfo-Router",
-    "Arena Score": 70.0,
+    "Arena Score": 69.99,
     "Optimal Selection Score": null,
     "Optimal Cost Score": null,
     "Optimal Acc. Score": null,
     "Robustness Score": 69.52,
     "Latency Score": null,
     "Accuracy": 75.82,
-    "Cost per 1k": 2.86
+    "Cost per 1k": 2.87
+  },
+  {
+    "Router Name": "Corealis Router",
+    "Arena Score": 69.88,
+    "Optimal Selection Score": null,
+    "Optimal Cost Score": null,
+    "Optimal Acc. Score": null,
+    "Robustness Score": 95.0,
+    "Latency Score": null,
+    "Accuracy": 75.88,
+    "Cost per 1k": 3.04
+  },
+  {
+    "Router Name": "Auto Router",
+    "Arena Score": 69.83,
+    "Optimal Selection Score": 41.13,
+    "Optimal Cost Score": 70.78,
+    "Optimal Acc. Score": 86.09,
+    "Robustness Score": 49.52,
+    "Latency Score": null,
+    "Accuracy": 70.42,
+    "Cost per 1k": 0.2
   },
   {
     "Router Name": "cruq-router",
-    "Arena Score": 69.89,
+    "Arena Score": 69.62,
     "Optimal Selection Score": null,
     "Optimal Cost Score": null,
     "Optimal Acc. Score": null,
     "Robustness Score": 81.67,
     "Latency Score": null,
     "Accuracy": 71.41,
-    "Cost per 1k": 0.41
-  },
-  {
-    "Router Name": "Auto Router",
-    "Arena Score": 69.8,
-    "Optimal Selection Score": 47.71,
-    "Optimal Cost Score": 60.25,
-    "Optimal Acc. Score": 86.09,
-    "Robustness Score": 49.52,
-    "Latency Score": null,
-    "Accuracy": 70.42,
-    "Cost per 1k": 0.21
+    "Cost per 1k": 0.51
   },
   {
     "Router Name": "Lynkr",
-    "Arena Score": 67.97,
-    "Optimal Selection Score": 13.48,
-    "Optimal Cost Score": 19.93,
+    "Arena Score": 67.96,
+    "Optimal Selection Score": 17.08,
+    "Optimal Cost Score": 21.86,
     "Optimal Acc. Score": 84.95,
     "Robustness Score": 92.38,
     "Latency Score": null,
