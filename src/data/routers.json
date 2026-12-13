@@ -580,7 +580,7 @@
     "affiliation": "Ant Digital Technologies",
     "githubUrl": "https://github.com/antgroup/DTRouter",
     "type": "closed-source",
-    "description": "Submitted by Ant Digital Technologies.",
+    "description": "Calls a decider model (pplx-decider-v1.3) once per query to classify the request, then picks the answering model from those labels and estimated costs.",
     "modelPool": [
       "glm-5.3-flash",
       "deepseek/deepseek-v4.1-flash",
@@ -594,7 +594,7 @@
     "affiliation": "@kruschdev",
     "githubUrl": "https://github.com/kruschdev",
     "type": "open-source",
-    "description": "Submitted by @kruschdev.",
+    "description": "Open-source router that picks a model with a fast prompt classifier (length, code blocks, math density, task keywords), without an extra LLM call.",
     "modelPool": [
       "deepseek/deepseek-v4-flash",
       "google/gemini-3.1-flash-lite",
@@ -607,7 +607,7 @@
     "affiliation": "@George-Avila",
     "githubUrl": "https://iq-routing.com",
     "type": "closed-source",
-    "description": "Submitted by @George-Avila.",
+    "description": "Closed-source production gateway: one routing decision and one generation per query across a five-model pool.",
     "modelPool": [
       "gemini-3-flash-preview",
       "gemini-3.8-flash",
@@ -621,7 +621,7 @@
     "affiliation": "Corealis Consulting AG",
     "githubUrl": "https://corealis.ch",
     "type": "closed-source",
-    "description": "Submitted by Corealis Consulting AG.",
+    "description": "A small prompted router model (jev-1.14) reads each request and picks one of three models and how much it reasons.",
     "modelPool": [
       "z-ai/glm-5.3@low",
       "z-ai/glm-5.3@high",
@@ -635,7 +635,7 @@
     "affiliation": "Liner",
     "githubUrl": "https://platform.liner.com",
     "type": "closed-source",
-    "description": "Submitted by Liner.",
+    "description": "Labels each query's task type and, for some types, asks a judge model (jev-1.13) whether Gemini 3 Flash will answer correctly before choosing among four models.",
     "modelPool": [
       "anthropic/claude-haiku-5.5",
       "deepseek/deepseek-v4-flash",
@@ -648,7 +648,7 @@
     "affiliation": "@ehanmire",
     "githubUrl": "https://github.com/ehanmire",
     "type": "closed-source",
-    "description": "Submitted by @ehanmire.",
+    "description": "A local Qwen3-4B classifier scores each query's requirements; per-model logistic regressions trade predicted accuracy against cost.",
     "modelPool": [
       "gpt-oss-20b",
       "z-ai/glm-5.3-flash",
@@ -661,7 +661,7 @@
     "affiliation": "@Hyeon-kki",
     "githubUrl": "https://github.com/Hyeon-kki",
     "type": "closed-source",
-    "description": "Submitted by @Hyeon-kki.",
+    "description": "Closed-source router that routes on query content with fixed profiles calibrated on a separate development set.",
     "modelPool": [
       "google/gemma-4-31b-it",
       "deepseek/deepseek-v4-flash",
@@ -674,7 +674,7 @@
     "affiliation": "@leopard627",
     "githubUrl": "https://alprouter.com",
     "type": "closed-source",
-    "description": "Submitted by @leopard627.",
+    "description": "OpenAI-compatible model gateway (auto:balanced); routing makes no LLM calls.",
     "modelPool": [
       "google/gemini-3.8-flash",
       "anthropic/claude-haiku-5.5",
@@ -688,7 +688,7 @@
     "affiliation": "@Develeste",
     "githubUrl": "https://github.com/Develeste",
     "type": "closed-source",
-    "description": "Submitted by @Develeste.",
+    "description": "Agreement cascade: DeepSeek V4 Flash answers first, Gemma 4 31B checks it, and Gemini 3.7 Flash settles disagreements.",
     "modelPool": [
       "deepseek/deepseek-v4-flash",
       "google/gemma-4-31b-it",
@@ -700,7 +700,7 @@
     "affiliation": "Prakani Harness",
     "githubUrl": "https://github.com/Prakani/prakani-router",
     "type": "open-source",
-    "description": "Submitted by Prakani Harness.",
+    "description": "Open-source router: on multiple-choice queries two decision models vote on the options; otherwise local predictors estimate each model's accuracy and cost and pick the best trade-off.",
     "modelPool": [
       "typesafe/jev-1.14",
       "deepseek/deepseek-v4-flash",
@@ -714,7 +714,7 @@
     "affiliation": "UCF",
     "githubUrl": "https://arxiv.org/abs/2602.02823/",
     "type": "open-source",
-    "description": "Submitted by UCF.",
+    "description": "Open-source router trained on 9k queries from 18 public datasets (no RouterArena data); predicts each model's quality and cost from a query embedding.",
     "modelPool": [
       "google/gemma-4-26b-a4b-it",
       "google/gemma-4-31b-it",
@@ -728,7 +728,7 @@
     "name": "AutoModelRouter",
     "affiliation": "KT",
     "type": "closed-source",
-    "description": "Submitted by KT.",
+    "description": "KT's router: a 0.3B mmBERT encoder labels each query's task, domain and level, and the cheapest model allowed for those labels answers.",
     "modelPool": [
       "google/gemini-3.8-flash@low",
       "google/gemini-3-flash-preview@none",
@@ -740,7 +740,7 @@
     "affiliation": "@ehanmire",
     "githubUrl": "https://github.com/ehanmire",
     "type": "closed-source",
-    "description": "Submitted by @ehanmire.",
+    "description": "A local Qwen3-1.7B reads each query in a classifier prompt, and its output drives the choice among three models.",
     "modelPool": [
       "google/gemini-3.8-flash",
       "openai/gpt-6.1-sol",
@@ -752,7 +752,7 @@
     "affiliation": "Sionic AI",
     "githubUrl": "https://opengateway.ai",
     "type": "closed-source",
-    "description": "Submitted by Sionic AI.",
+    "description": "A task classifier (jev-omni) labels each prompt; a fixed per-task table then picks a model or an answer-agreement cascade.",
     "modelPool": [
       "google/gemini-3-flash-preview",
       "google/gemini-3.1-flash-lite",
@@ -766,7 +766,7 @@
     "affiliation": "@subin0-kim",
     "githubUrl": "https://github.com/subin0-kim",
     "type": "closed-source",
-    "description": "Submitted by @subin0-kim.",
+    "description": "One jev-1.14 call per query labels the request; a model trained on non-RouterArena data picks among six models.",
     "modelPool": [
       "inclusionai/ling-3.0-flash",
       "google/gemma-4-31b-it",
@@ -781,7 +781,7 @@
     "affiliation": "Liner",
     "githubUrl": "https://platform.liner.com",
     "type": "closed-source",
-    "description": "Submitted by Liner.",
+    "description": "A rule-based labeler assigns each query a task type; a fixed table maps it to one model or an agreement cascade.",
     "modelPool": [
       "deepseek/deepseek-v4-flash",
       "deepseek/deepseek-v4-flash@high",
@@ -795,7 +795,7 @@
     "affiliation": "@Harunercul",
     "githubUrl": "https://github.com/Harunercul/argrouter",
     "type": "open-source",
-    "description": "Submitted by @Harunercul.",
+    "description": "Open-source cluster router: embeds each query, assigns it to one of 30 clusters, and picks the model with the best estimated correctness minus cost.",
     "modelPool": [
       "tencent/hy4-flash",
       "google/gemini-3.7-flash@low",
