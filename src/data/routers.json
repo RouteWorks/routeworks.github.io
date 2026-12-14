@@ -579,6 +579,7 @@
     "name": "DT-Router",
     "affiliation": "Ant Digital Technologies",
     "githubUrl": "https://github.com/antgroup/DTRouter",
+    "websiteUrl": "https://antdigital.com/products",
     "type": "closed-source",
     "description": "Calls a decider model (pplx-decider-v1.3) once per query to classify the request, then picks the answering model from those labels and estimated costs.",
     "modelPool": [
