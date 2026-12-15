@@ -810,7 +810,7 @@
     "affiliation": "Publicis Sapient",
     "githubUrl": "https://github.com/lalitkumarps",
     "type": "closed-source",
-    "description": "Submitted by Publicis Sapient.",
+    "description": "Publicis Sapient's production router, v2: a ModernBERT classifier predicts each prompt's difficulty, task and domain, and a routing table built from internal evaluation logs picks the cheapest model in the right quality band.",
     "modelPool": [
       "gemini-3-flash-preview",
       "google/gemini-3.1-flash-lite",
