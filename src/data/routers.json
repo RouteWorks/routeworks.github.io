@@ -804,5 +804,28 @@
       "anthropic/claude-haiku-5.5",
       "google/gemini-3.7-flash@minimal"
     ]
+  },
+  "SapientAI Auto Router v2": {
+    "name": "SapientAI Auto Router v2",
+    "affiliation": "Publicis Sapient",
+    "githubUrl": "https://github.com/lalitkumarps",
+    "type": "closed-source",
+    "description": "Submitted by Publicis Sapient.",
+    "modelPool": [
+      "gemini-3-flash-preview",
+      "google/gemini-3.1-flash-lite",
+      "gpt-4o-mini",
+      "claude-opus-4-7",
+      "gpt-5-nano",
+      "gpt-5-mini",
+      "gemini-2.5-flash",
+      "gemini-3.1-pro-preview",
+      "qwen/qwen3-next-80b-a3b-instruct",
+      "gpt-5.4-mini",
+      "gpt-4o",
+      "claude-sonnet-4-5",
+      "gemini-3.8-flash",
+      "gpt-5.6-luna"
+    ]
   }
 }

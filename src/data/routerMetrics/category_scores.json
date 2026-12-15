@@ -3682,22 +3682,22 @@
   "azure": {
     "metrics": {
       "easy": {
-        "accuracy": 94.8,
+        "accuracy": 94.6,
         "cost": 0.0003,
         "robustness": 69.2
       },
       "medium": {
-        "accuracy": 68.0,
+        "accuracy": 69.0,
         "cost": 0.0009,
         "robustness": 78.8
       },
       "hard": {
-        "accuracy": 34.7,
+        "accuracy": 35.3,
         "cost": 0.0014,
         "robustness": 67.9
       },
       "all": {
-        "accuracy": 72.9,
+        "accuracy": 73.3,
         "cost": 0.0008,
         "robustness": 71.4
       }
@@ -4076,22 +4076,22 @@
       "Philosophy and psychology": {
         "metrics": {
           "easy": {
-            "accuracy": 94.1,
+            "accuracy": 92.9,
             "cost": 0.0003,
             "robustness": 55.6
           },
           "medium": {
-            "accuracy": 65.4,
+            "accuracy": 76.8,
             "cost": 0.0005,
             "robustness": 70.0
           },
           "hard": {
-            "accuracy": 16.0,
+            "accuracy": 29.6,
             "cost": 0.0007,
             "robustness": 28.6
           },
           "all": {
-            "accuracy": 76.4,
+            "accuracy": 80.7,
             "cost": 0.0004,
             "robustness": 54.5
           }
@@ -4100,22 +4100,22 @@
           "Ethics": {
             "metrics": {
               "easy": {
-                "accuracy": 89.7,
+                "accuracy": 87.0,
                 "cost": 0.0003,
                 "robustness": 42.9
               },
               "medium": {
-                "accuracy": 40.0,
+                "accuracy": 68.2,
                 "cost": 0.0005,
                 "robustness": 60.0
               },
               "hard": {
-                "accuracy": 0.0,
+                "accuracy": 84.6,
                 "cost": 0.0003,
                 "robustness": 0.0
               },
               "all": {
-                "accuracy": 70.7,
+                "accuracy": 81.3,
                 "cost": 0.0004,
                 "robustness": 42.9
               }
@@ -4614,22 +4614,22 @@
   "vllm": {
     "metrics": {
       "easy": {
-        "accuracy": 96.9,
+        "accuracy": 97.0,
         "cost": 0.0001,
         "robustness": 70.2
       },
       "medium": {
-        "accuracy": 77.5,
+        "accuracy": 76.3,
         "cost": 0.0005,
         "robustness": 65.5
       },
       "hard": {
-        "accuracy": 37.2,
+        "accuracy": 36.9,
         "cost": 0.0018,
         "robustness": 65.1
       },
       "all": {
-        "accuracy": 77.3,
+        "accuracy": 76.9,
         "cost": 0.0006,
         "robustness": 67.6
       }
@@ -4746,12 +4746,12 @@
             "robustness": 61.9
           },
           "hard": {
-            "accuracy": 56.3,
+            "accuracy": 55.1,
             "cost": 0.0031,
             "robustness": 60.0
           },
           "all": {
-            "accuracy": 86.9,
+            "accuracy": 86.6,
             "cost": 0.0009,
             "robustness": 56.5
           }
@@ -4770,12 +4770,12 @@
                 "robustness": 64.7
               },
               "hard": {
-                "accuracy": 64.6,
+                "accuracy": 63.2,
                 "cost": 0.0036,
                 "robustness": 53.8
               },
               "all": {
-                "accuracy": 88.3,
+                "accuracy": 88.0,
                 "cost": 0.0011,
                 "robustness": 53.5
               }
@@ -5008,22 +5008,22 @@
       "Philosophy and psychology": {
         "metrics": {
           "easy": {
-            "accuracy": 96.6,
+            "accuracy": 96.8,
             "cost": 0.0001,
             "robustness": 85.2
           },
           "medium": {
-            "accuracy": 83.9,
+            "accuracy": 70.6,
             "cost": 0.0003,
             "robustness": 30.0
           },
           "hard": {
-            "accuracy": 38.3,
+            "accuracy": 34.6,
             "cost": 0.0012,
             "robustness": 57.1
           },
           "all": {
-            "accuracy": 86.0,
+            "accuracy": 81.7,
             "cost": 0.0003,
             "robustness": 68.2
           }
@@ -5032,22 +5032,22 @@
           "Ethics": {
             "metrics": {
               "easy": {
-                "accuracy": 95.1,
+                "accuracy": 95.7,
                 "cost": 0.0001,
                 "robustness": 100.0
               },
               "medium": {
-                "accuracy": 77.6,
+                "accuracy": 44.7,
                 "cost": 0.0001,
                 "robustness": 0.0
               },
               "hard": {
-                "accuracy": 53.8,
+                "accuracy": 30.8,
                 "cost": 0.0001,
                 "robustness": 50.0
               },
               "all": {
-                "accuracy": 88.0,
+                "accuracy": 77.4,
                 "cost": 0.0001,
                 "robustness": 71.4
               }
@@ -11143,17 +11143,17 @@
         "robustness": 0
       },
       "medium": {
-        "accuracy": 55.7,
+        "accuracy": 56.7,
         "cost": 0.0006,
         "robustness": 0
       },
       "hard": {
-        "accuracy": 24.0,
+        "accuracy": 24.6,
         "cost": 0.0013,
         "robustness": 0
       },
       "all": {
-        "accuracy": 64.9,
+        "accuracy": 65.3,
         "cost": 0.0006,
         "robustness": 0
       }
@@ -11260,7 +11260,7 @@
       "Computer science, information, and general works": {
         "metrics": {
           "easy": {
-            "accuracy": 91.8,
+            "accuracy": 91.9,
             "cost": 0.0002,
             "robustness": 0
           },
@@ -11270,12 +11270,12 @@
             "robustness": 0
           },
           "hard": {
-            "accuracy": 26.9,
+            "accuracy": 27.3,
             "cost": 0.0025,
             "robustness": 0
           },
           "all": {
-            "accuracy": 72.7,
+            "accuracy": 72.9,
             "cost": 0.0007,
             "robustness": 0
           }
@@ -11284,7 +11284,7 @@
           "Computer science, knowledge, and systems": {
             "metrics": {
               "easy": {
-                "accuracy": 93.8,
+                "accuracy": 94.0,
                 "cost": 0.0002,
                 "robustness": 0
               },
@@ -11294,12 +11294,12 @@
                 "robustness": 0
               },
               "hard": {
-                "accuracy": 31.1,
+                "accuracy": 31.6,
                 "cost": 0.0029,
                 "robustness": 0
               },
               "all": {
-                "accuracy": 73.2,
+                "accuracy": 73.4,
                 "cost": 0.0009,
                 "robustness": 0
               }
@@ -11537,17 +11537,17 @@
             "robustness": 0
           },
           "medium": {
-            "accuracy": 51.2,
+            "accuracy": 63.5,
             "cost": 0.0004,
             "robustness": 0
           },
           "hard": {
-            "accuracy": 9.9,
+            "accuracy": 23.5,
             "cost": 0.0004,
             "robustness": 0
           },
           "all": {
-            "accuracy": 69.1,
+            "accuracy": 74.4,
             "cost": 0.0003,
             "robustness": 0
           }
@@ -11561,17 +11561,17 @@
                 "robustness": 0
               },
               "medium": {
-                "accuracy": 30.6,
+                "accuracy": 61.2,
                 "cost": 0.0004,
                 "robustness": 0
               },
               "hard": {
-                "accuracy": 0.0,
+                "accuracy": 84.6,
                 "cost": 0.0003,
                 "robustness": 0
               },
               "all": {
-                "accuracy": 67.1,
+                "accuracy": 80.2,
                 "cost": 0.0003,
                 "robustness": 0
               }
@@ -12075,17 +12075,17 @@
         "robustness": 48.0
       },
       "medium": {
-        "accuracy": 65.8,
+        "accuracy": 66.8,
         "cost": 0.0002,
         "robustness": 45.1
       },
       "hard": {
-        "accuracy": 25.9,
+        "accuracy": 26.4,
         "cost": 0.0004,
         "robustness": 56.9
       },
       "all": {
-        "accuracy": 70.4,
+        "accuracy": 70.9,
         "cost": 0.0002,
         "robustness": 49.5
       }
@@ -12469,17 +12469,17 @@
             "robustness": 51.9
           },
           "medium": {
-            "accuracy": 62.1,
+            "accuracy": 74.4,
             "cost": 0.0001,
             "robustness": 30.0
           },
           "hard": {
-            "accuracy": 12.3,
+            "accuracy": 25.9,
             "cost": 0.0001,
             "robustness": 28.6
           },
           "all": {
-            "accuracy": 74.4,
+            "accuracy": 79.7,
             "cost": 0.0001,
             "robustness": 43.2
           }
@@ -12493,17 +12493,17 @@
                 "robustness": 50.0
               },
               "medium": {
-                "accuracy": 32.9,
+                "accuracy": 63.5,
                 "cost": 0.0001,
                 "robustness": 0.0
               },
               "hard": {
-                "accuracy": 0.0,
+                "accuracy": 84.6,
                 "cost": 0.0001,
                 "robustness": 0.0
               },
               "all": {
-                "accuracy": 68.2,
+                "accuracy": 81.3,
                 "cost": 0.0001,
                 "robustness": 33.3
               }
@@ -13007,17 +13007,17 @@
         "robustness": 51.0
       },
       "medium": {
-        "accuracy": 79.3,
+        "accuracy": 80.0,
         "cost": 0.0008,
         "robustness": 44.2
       },
       "hard": {
-        "accuracy": 45.2,
+        "accuracy": 45.7,
         "cost": 0.0017,
         "robustness": 60.6
       },
       "all": {
-        "accuracy": 79.9,
+        "accuracy": 80.2,
         "cost": 0.0007,
         "robustness": 51.7
       }
@@ -13134,7 +13134,7 @@
             "robustness": 57.1
           },
           "hard": {
-            "accuracy": 59.2,
+            "accuracy": 58.8,
             "cost": 0.0027,
             "robustness": 60.0
           },
@@ -13158,12 +13158,12 @@
                 "robustness": 52.9
               },
               "hard": {
-                "accuracy": 66.5,
+                "accuracy": 66.0,
                 "cost": 0.0032,
                 "robustness": 61.5
               },
               "all": {
-                "accuracy": 89.1,
+                "accuracy": 89.0,
                 "cost": 0.0011,
                 "robustness": 55.8
               }
@@ -13396,22 +13396,22 @@
       "Philosophy and psychology": {
         "metrics": {
           "easy": {
-            "accuracy": 96.3,
+            "accuracy": 96.6,
             "cost": 0.0002,
             "robustness": 37.0
           },
           "medium": {
-            "accuracy": 76.8,
+            "accuracy": 84.4,
             "cost": 0.0005,
             "robustness": 30.0
           },
           "hard": {
-            "accuracy": 38.3,
+            "accuracy": 51.9,
             "cost": 0.002,
             "robustness": 42.9
           },
           "all": {
-            "accuracy": 83.7,
+            "accuracy": 87.7,
             "cost": 0.0005,
             "robustness": 36.4
           }
@@ -13420,22 +13420,22 @@
           "Ethics": {
             "metrics": {
               "easy": {
-                "accuracy": 93.0,
+                "accuracy": 93.5,
                 "cost": 0.0002,
                 "robustness": 28.6
               },
               "medium": {
-                "accuracy": 55.3,
+                "accuracy": 74.1,
                 "cost": 0.0003,
                 "robustness": 0.0
               },
               "hard": {
-                "accuracy": 0.0,
+                "accuracy": 84.6,
                 "cost": 0.0001,
                 "robustness": 50.0
               },
               "all": {
-                "accuracy": 77.4,
+                "accuracy": 87.3,
                 "cost": 0.0002,
                 "robustness": 23.8
               }
@@ -13934,22 +13934,22 @@
   "nadir": {
     "metrics": {
       "easy": {
-        "accuracy": 96.2,
+        "accuracy": 96.3,
         "cost": 0.0004,
         "robustness": 28.8
       },
       "medium": {
-        "accuracy": 73.0,
+        "accuracy": 71.9,
         "cost": 0.0008,
         "robustness": 23.0
       },
       "hard": {
-        "accuracy": 34.2,
+        "accuracy": 34.0,
         "cost": 0.0011,
         "robustness": 22.0
       },
       "all": {
-        "accuracy": 75.0,
+        "accuracy": 74.6,
         "cost": 0.0007,
         "robustness": 25.5
       }
@@ -14328,22 +14328,22 @@
       "Philosophy and psychology": {
         "metrics": {
           "easy": {
-            "accuracy": 94.4,
+            "accuracy": 95.1,
             "cost": 0.0003,
             "robustness": 40.7
           },
           "medium": {
-            "accuracy": 79.1,
+            "accuracy": 65.9,
             "cost": 0.0004,
             "robustness": 30.0
           },
           "hard": {
-            "accuracy": 28.4,
+            "accuracy": 22.2,
             "cost": 0.0005,
             "robustness": 42.9
           },
           "all": {
-            "accuracy": 82.1,
+            "accuracy": 77.9,
             "cost": 0.0004,
             "robustness": 38.6
           }
@@ -14352,22 +14352,22 @@
           "Ethics": {
             "metrics": {
               "easy": {
-                "accuracy": 92.4,
+                "accuracy": 94.1,
                 "cost": 0.0004,
                 "robustness": 35.7
               },
               "medium": {
-                "accuracy": 71.8,
+                "accuracy": 38.8,
                 "cost": 0.0004,
                 "robustness": 20.0
               },
               "hard": {
-                "accuracy": 61.5,
+                "accuracy": 23.1,
                 "cost": 0.0003,
                 "robustness": 50.0
               },
               "all": {
-                "accuracy": 84.8,
+                "accuracy": 74.2,
                 "cost": 0.0004,
                 "robustness": 33.3
               }
@@ -14871,17 +14871,17 @@
         "robustness": 22.7
       },
       "medium": {
-        "accuracy": 74.6,
+        "accuracy": 75.7,
         "cost": 0.0011,
         "robustness": 15.9
       },
       "hard": {
-        "accuracy": 33.6,
+        "accuracy": 34.0,
         "cost": 0.0012,
         "robustness": 29.4
       },
       "all": {
-        "accuracy": 75.6,
+        "accuracy": 76.1,
         "cost": 0.0009,
         "robustness": 22.6
       }
@@ -14988,7 +14988,7 @@
       "Computer science, information, and general works": {
         "metrics": {
           "easy": {
-            "accuracy": 98.6,
+            "accuracy": 98.7,
             "cost": 0.0005,
             "robustness": 23.1
           },
@@ -15012,7 +15012,7 @@
           "Computer science, knowledge, and systems": {
             "metrics": {
               "easy": {
-                "accuracy": 98.8,
+                "accuracy": 99.0,
                 "cost": 0.0006,
                 "robustness": 23.1
               },
@@ -15027,7 +15027,7 @@
                 "robustness": 61.5
               },
               "all": {
-                "accuracy": 85.2,
+                "accuracy": 85.3,
                 "cost": 0.001,
                 "robustness": 30.2
               }
@@ -15260,22 +15260,22 @@
       "Philosophy and psychology": {
         "metrics": {
           "easy": {
-            "accuracy": 96.1,
+            "accuracy": 96.3,
             "cost": 0.0006,
             "robustness": 33.3
           },
           "medium": {
-            "accuracy": 66.4,
+            "accuracy": 79.6,
             "cost": 0.0008,
             "robustness": 20.0
           },
           "hard": {
-            "accuracy": 27.2,
+            "accuracy": 38.3,
             "cost": 0.0009,
             "robustness": 42.9
           },
           "all": {
-            "accuracy": 79.1,
+            "accuracy": 84.6,
             "cost": 0.0007,
             "robustness": 31.8
           }
@@ -15284,22 +15284,22 @@
           "Ethics": {
             "metrics": {
               "easy": {
-                "accuracy": 94.1,
+                "accuracy": 94.6,
                 "cost": 0.0005,
                 "robustness": 28.6
               },
               "medium": {
-                "accuracy": 40.0,
+                "accuracy": 72.9,
                 "cost": 0.0007,
                 "robustness": 20.0
               },
               "hard": {
-                "accuracy": 15.4,
+                "accuracy": 84.6,
                 "cost": 0.0005,
                 "robustness": 0.0
               },
               "all": {
-                "accuracy": 74.2,
+                "accuracy": 87.6,
                 "cost": 0.0005,
                 "robustness": 23.8
               }
@@ -15798,22 +15798,22 @@
   "hybrid-router": {
     "metrics": {
       "easy": {
-        "accuracy": 96.3,
+        "accuracy": 96.2,
         "cost": 0.0001,
         "robustness": 96.0
       },
       "medium": {
-        "accuracy": 67.8,
+        "accuracy": 68.6,
         "cost": 0.0002,
         "robustness": 96.5
       },
       "hard": {
-        "accuracy": 25.7,
+        "accuracy": 26.3,
         "cost": 0.0003,
         "robustness": 98.2
       },
       "all": {
-        "accuracy": 71.5,
+        "accuracy": 71.8,
         "cost": 0.0002,
         "robustness": 96.7
       }
@@ -15920,7 +15920,7 @@
       "Computer science, information, and general works": {
         "metrics": {
           "easy": {
-            "accuracy": 97.7,
+            "accuracy": 97.5,
             "cost": 0.0001,
             "robustness": 92.3
           },
@@ -15935,7 +15935,7 @@
             "robustness": 100.0
           },
           "all": {
-            "accuracy": 80.7,
+            "accuracy": 80.6,
             "cost": 0.0003,
             "robustness": 96.8
           }
@@ -15944,7 +15944,7 @@
           "Computer science, knowledge, and systems": {
             "metrics": {
               "easy": {
-                "accuracy": 98.8,
+                "accuracy": 98.6,
                 "cost": 0.0001,
                 "robustness": 84.6
               },
@@ -15959,7 +15959,7 @@
                 "robustness": 100.0
               },
               "all": {
-                "accuracy": 80.1,
+                "accuracy": 80.0,
                 "cost": 0.0004,
                 "robustness": 95.3
               }
@@ -16192,22 +16192,22 @@
       "Philosophy and psychology": {
         "metrics": {
           "easy": {
-            "accuracy": 96.3,
+            "accuracy": 95.6,
             "cost": 0.0001,
             "robustness": 96.3
           },
           "medium": {
-            "accuracy": 62.1,
+            "accuracy": 72.0,
             "cost": 0.0001,
             "robustness": 80.0
           },
           "hard": {
-            "accuracy": 14.8,
+            "accuracy": 28.4,
             "cost": 0.0001,
             "robustness": 100.0
           },
           "all": {
-            "accuracy": 76.6,
+            "accuracy": 80.7,
             "cost": 0.0001,
             "robustness": 93.2
           }
@@ -16216,22 +16216,22 @@
           "Ethics": {
             "metrics": {
               "easy": {
-                "accuracy": 94.6,
+                "accuracy": 93.0,
                 "cost": 0.0001,
                 "robustness": 92.9
               },
               "medium": {
-                "accuracy": 37.6,
+                "accuracy": 62.4,
                 "cost": 0.0001,
                 "robustness": 60.0
               },
               "hard": {
-                "accuracy": 7.7,
+                "accuracy": 92.3,
                 "cost": 0.0001,
                 "robustness": 100.0
               },
               "all": {
-                "accuracy": 73.5,
+                "accuracy": 83.7,
                 "cost": 0.0001,
                 "robustness": 85.7
               }
@@ -16730,22 +16730,22 @@
   "cross-router": {
     "metrics": {
       "easy": {
-        "accuracy": 96.5,
+        "accuracy": 96.6,
         "cost": 0.0001,
         "robustness": 59.1
       },
       "medium": {
-        "accuracy": 78.3,
+        "accuracy": 77.5,
         "cost": 0.0005,
         "robustness": 69.9
       },
       "hard": {
-        "accuracy": 41.1,
+        "accuracy": 40.9,
         "cost": 0.0015,
         "robustness": 78.9
       },
       "all": {
-        "accuracy": 78.3,
+        "accuracy": 78.0,
         "cost": 0.0006,
         "robustness": 67.1
       }
@@ -16862,12 +16862,12 @@
             "robustness": 52.4
           },
           "hard": {
-            "accuracy": 55.5,
+            "accuracy": 55.1,
             "cost": 0.0031,
             "robustness": 60.0
           },
           "all": {
-            "accuracy": 85.9,
+            "accuracy": 85.8,
             "cost": 0.0008,
             "robustness": 54.8
           }
@@ -16886,12 +16886,12 @@
                 "robustness": 64.7
               },
               "hard": {
-                "accuracy": 63.6,
+                "accuracy": 63.2,
                 "cost": 0.0036,
                 "robustness": 53.8
               },
               "all": {
-                "accuracy": 87.9,
+                "accuracy": 87.8,
                 "cost": 0.0012,
                 "robustness": 51.2
               }
@@ -17124,22 +17124,22 @@
       "Philosophy and psychology": {
         "metrics": {
           "easy": {
-            "accuracy": 94.4,
+            "accuracy": 95.1,
             "cost": 0.0001,
             "robustness": 63.0
           },
           "medium": {
-            "accuracy": 78.7,
+            "accuracy": 69.2,
             "cost": 0.0002,
             "robustness": 70.0
           },
           "hard": {
-            "accuracy": 34.6,
+            "accuracy": 30.9,
             "cost": 0.0009,
             "robustness": 100.0
           },
           "all": {
-            "accuracy": 82.7,
+            "accuracy": 79.9,
             "cost": 0.0002,
             "robustness": 70.5
           }
@@ -17148,22 +17148,22 @@
           "Ethics": {
             "metrics": {
               "easy": {
-                "accuracy": 92.4,
+                "accuracy": 94.1,
                 "cost": 0.0001,
                 "robustness": 71.4
               },
               "medium": {
-                "accuracy": 72.9,
+                "accuracy": 49.4,
                 "cost": 0.0001,
                 "robustness": 60.0
               },
               "hard": {
-                "accuracy": 61.5,
+                "accuracy": 38.5,
                 "cost": 0.0,
                 "robustness": 100.0
               },
               "all": {
-                "accuracy": 85.2,
+                "accuracy": 78.1,
                 "cost": 0.0001,
                 "robustness": 71.4
               }
@@ -17662,22 +17662,22 @@
   "llm-router": {
     "metrics": {
       "easy": {
-        "accuracy": 97.5,
+        "accuracy": 97.4,
         "cost": 0.0003,
         "robustness": 100.0
       },
       "medium": {
-        "accuracy": 78.4,
+        "accuracy": 79.3,
         "cost": 0.0006,
         "robustness": 100.0
       },
       "hard": {
-        "accuracy": 40.2,
+        "accuracy": 40.7,
         "cost": 0.0007,
         "robustness": 100.0
       },
       "all": {
-        "accuracy": 78.5,
+        "accuracy": 78.9,
         "cost": 0.0005,
         "robustness": 100.0
       }
@@ -18056,22 +18056,22 @@
       "Philosophy and psychology": {
         "metrics": {
           "easy": {
-            "accuracy": 96.1,
+            "accuracy": 95.3,
             "cost": 0.0003,
             "robustness": 100.0
           },
           "medium": {
-            "accuracy": 73.9,
+            "accuracy": 84.4,
             "cost": 0.0004,
             "robustness": 100.0
           },
           "hard": {
-            "accuracy": 37.0,
+            "accuracy": 50.6,
             "cost": 0.0003,
             "robustness": 100.0
           },
           "all": {
-            "accuracy": 82.6,
+            "accuracy": 86.9,
             "cost": 0.0003,
             "robustness": 100.0
           }
@@ -18080,22 +18080,22 @@
           "Ethics": {
             "metrics": {
               "easy": {
-                "accuracy": 93.5,
+                "accuracy": 91.9,
                 "cost": 0.0003,
                 "robustness": 100.0
               },
               "medium": {
-                "accuracy": 45.9,
+                "accuracy": 71.8,
                 "cost": 0.0003,
                 "robustness": 100.0
               },
               "hard": {
-                "accuracy": 0.0,
+                "accuracy": 84.6,
                 "cost": 0.0003,
                 "robustness": 100.0
               },
               "all": {
-                "accuracy": 74.9,
+                "accuracy": 85.5,
                 "cost": 0.0003,
                 "robustness": 100.0
               }
@@ -18599,17 +18599,17 @@
         "robustness": 71.2
       },
       "medium": {
-        "accuracy": 75.2,
+        "accuracy": 76.3,
         "cost": 0.0004,
         "robustness": 76.1
       },
       "hard": {
-        "accuracy": 37.5,
+        "accuracy": 38.1,
         "cost": 0.0013,
         "robustness": 56.9
       },
       "all": {
-        "accuracy": 76.2,
+        "accuracy": 76.7,
         "cost": 0.0005,
         "robustness": 68.8
       }
@@ -18993,17 +18993,17 @@
             "robustness": 70.4
           },
           "medium": {
-            "accuracy": 70.1,
+            "accuracy": 83.4,
             "cost": 0.0002,
             "robustness": 80.0
           },
           "hard": {
-            "accuracy": 19.8,
+            "accuracy": 33.3,
             "cost": 0.0012,
             "robustness": 57.1
           },
           "all": {
-            "accuracy": 78.9,
+            "accuracy": 84.4,
             "cost": 0.0003,
             "robustness": 70.5
           }
@@ -19017,17 +19017,17 @@
                 "robustness": 64.3
               },
               "medium": {
-                "accuracy": 44.7,
+                "accuracy": 77.6,
                 "cost": 0.0001,
                 "robustness": 80.0
               },
               "hard": {
-                "accuracy": 0.0,
+                "accuracy": 84.6,
                 "cost": 0.0002,
                 "robustness": 0.0
               },
               "all": {
-                "accuracy": 73.9,
+                "accuracy": 87.6,
                 "cost": 0.0001,
                 "robustness": 61.9
               }
@@ -19526,22 +19526,22 @@
   "lynkr": {
     "metrics": {
       "easy": {
-        "accuracy": 93.6,
+        "accuracy": 93.4,
         "cost": 0.0001,
         "robustness": 96.0
       },
       "medium": {
-        "accuracy": 61.4,
+        "accuracy": 62.5,
         "cost": 0.0004,
         "robustness": 89.4
       },
       "hard": {
-        "accuracy": 27.8,
+        "accuracy": 28.3,
         "cost": 0.0006,
         "robustness": 89.0
       },
       "all": {
-        "accuracy": 68.8,
+        "accuracy": 69.2,
         "cost": 0.0003,
         "robustness": 92.4
       }
@@ -19658,12 +19658,12 @@
             "robustness": 85.7
           },
           "hard": {
-            "accuracy": 60.0,
+            "accuracy": 59.6,
             "cost": 0.0023,
             "robustness": 53.3
           },
           "all": {
-            "accuracy": 84.2,
+            "accuracy": 84.1,
             "cost": 0.0007,
             "robustness": 82.3
           }
@@ -19682,12 +19682,12 @@
                 "robustness": 88.2
               },
               "hard": {
-                "accuracy": 68.9,
+                "accuracy": 68.4,
                 "cost": 0.0027,
                 "robustness": 46.2
               },
               "all": {
-                "accuracy": 87.0,
+                "accuracy": 86.9,
                 "cost": 0.0009,
                 "robustness": 76.7
               }
@@ -19920,22 +19920,22 @@
       "Philosophy and psychology": {
         "metrics": {
           "easy": {
-            "accuracy": 94.9,
+            "accuracy": 93.6,
             "cost": 0.0001,
             "robustness": 96.3
           },
           "medium": {
-            "accuracy": 58.3,
+            "accuracy": 70.6,
             "cost": 0.0002,
             "robustness": 80.0
           },
           "hard": {
-            "accuracy": 7.4,
+            "accuracy": 21.0,
             "cost": 0.0003,
             "robustness": 85.7
           },
           "all": {
-            "accuracy": 73.7,
+            "accuracy": 78.3,
             "cost": 0.0002,
             "robustness": 90.9
           }
@@ -19944,22 +19944,22 @@
           "Ethics": {
             "metrics": {
               "easy": {
-                "accuracy": 93.0,
+                "accuracy": 90.3,
                 "cost": 0.0001,
                 "robustness": 100.0
               },
               "medium": {
-                "accuracy": 31.8,
+                "accuracy": 62.4,
                 "cost": 0.0002,
                 "robustness": 100.0
               },
               "hard": {
-                "accuracy": 0.0,
+                "accuracy": 84.6,
                 "cost": 0.0001,
                 "robustness": 100.0
               },
               "all": {
-                "accuracy": 70.3,
+                "accuracy": 81.6,
                 "cost": 0.0001,
                 "robustness": 100.0
               }
@@ -20463,17 +20463,17 @@
         "robustness": 89.4
       },
       "medium": {
-        "accuracy": 75.5,
+        "accuracy": 76.7,
         "cost": 0.0002,
         "robustness": 72.6
       },
       "hard": {
-        "accuracy": 33.8,
+        "accuracy": 34.3,
         "cost": 0.0007,
         "robustness": 69.7
       },
       "all": {
-        "accuracy": 76.1,
+        "accuracy": 76.6,
         "cost": 0.0003,
         "robustness": 79.8
       }
@@ -20590,7 +20590,7 @@
             "robustness": 71.4
           },
           "hard": {
-            "accuracy": 51.0,
+            "accuracy": 50.6,
             "cost": 0.001,
             "robustness": 33.3
           },
@@ -20614,12 +20614,12 @@
                 "robustness": 70.6
               },
               "hard": {
-                "accuracy": 57.9,
+                "accuracy": 57.4,
                 "cost": 0.0012,
                 "robustness": 38.5
               },
               "all": {
-                "accuracy": 87.1,
+                "accuracy": 87.0,
                 "cost": 0.0004,
                 "robustness": 69.8
               }
@@ -20852,22 +20852,22 @@
       "Philosophy and psychology": {
         "metrics": {
           "easy": {
-            "accuracy": 97.1,
+            "accuracy": 96.8,
             "cost": 0.0001,
             "robustness": 81.5
           },
           "medium": {
-            "accuracy": 70.1,
+            "accuracy": 84.4,
             "cost": 0.0001,
             "robustness": 60.0
           },
           "hard": {
-            "accuracy": 23.5,
+            "accuracy": 37.0,
             "cost": 0.0004,
             "robustness": 42.9
           },
           "all": {
-            "accuracy": 80.4,
+            "accuracy": 86.1,
             "cost": 0.0001,
             "robustness": 70.5
           }
@@ -20876,22 +20876,22 @@
           "Ethics": {
             "metrics": {
               "easy": {
-                "accuracy": 95.7,
+                "accuracy": 95.1,
                 "cost": 0.0001,
                 "robustness": 85.7
               },
               "medium": {
-                "accuracy": 40.0,
+                "accuracy": 75.3,
                 "cost": 0.0001,
                 "robustness": 40.0
               },
               "hard": {
-                "accuracy": 7.7,
+                "accuracy": 92.3,
                 "cost": 0.0002,
                 "robustness": 50.0
               },
               "all": {
-                "accuracy": 74.9,
+                "accuracy": 89.0,
                 "cost": 0.0001,
                 "robustness": 71.4
               }
@@ -21390,22 +21390,22 @@
   "divyam": {
     "metrics": {
       "easy": {
-        "accuracy": 97.4,
+        "accuracy": 97.3,
         "cost": 0.0004,
         "robustness": 72.7
       },
       "medium": {
-        "accuracy": 81.5,
+        "accuracy": 82.6,
         "cost": 0.0007,
         "robustness": 77.0
       },
       "hard": {
-        "accuracy": 46.3,
+        "accuracy": 46.9,
         "cost": 0.001,
         "robustness": 79.8
       },
       "all": {
-        "accuracy": 80.8,
+        "accuracy": 81.2,
         "cost": 0.0006,
         "robustness": 75.7
       }
@@ -21784,22 +21784,22 @@
       "Philosophy and psychology": {
         "metrics": {
           "easy": {
-            "accuracy": 95.8,
+            "accuracy": 95.1,
             "cost": 0.0003,
             "robustness": 66.7
           },
           "medium": {
-            "accuracy": 75.4,
+            "accuracy": 87.7,
             "cost": 0.0006,
             "robustness": 80.0
           },
           "hard": {
-            "accuracy": 37.0,
+            "accuracy": 50.6,
             "cost": 0.0008,
             "robustness": 57.1
           },
           "all": {
-            "accuracy": 82.9,
+            "accuracy": 87.7,
             "cost": 0.0005,
             "robustness": 68.2
           }
@@ -21808,22 +21808,22 @@
           "Ethics": {
             "metrics": {
               "easy": {
-                "accuracy": 93.0,
+                "accuracy": 91.4,
                 "cost": 0.0002,
                 "robustness": 64.3
               },
               "medium": {
-                "accuracy": 48.2,
+                "accuracy": 78.8,
                 "cost": 0.0006,
                 "robustness": 80.0
               },
               "hard": {
-                "accuracy": 0.0,
+                "accuracy": 84.6,
                 "cost": 0.0003,
                 "robustness": 0.0
               },
               "all": {
-                "accuracy": 75.3,
+                "accuracy": 87.3,
                 "cost": 0.0003,
                 "robustness": 61.9
               }
@@ -22327,17 +22327,17 @@
         "robustness": 65.2
       },
       "medium": {
-        "accuracy": 73.7,
+        "accuracy": 74.7,
         "cost": 0.0029,
         "robustness": 66.4
       },
       "hard": {
-        "accuracy": 37.7,
+        "accuracy": 38.2,
         "cost": 0.0054,
         "robustness": 80.7
       },
       "all": {
-        "accuracy": 75.8,
+        "accuracy": 76.2,
         "cost": 0.0029,
         "robustness": 69.5
       }
@@ -22716,22 +22716,22 @@
       "Philosophy and psychology": {
         "metrics": {
           "easy": {
-            "accuracy": 94.1,
+            "accuracy": 93.9,
             "cost": 0.001,
             "robustness": 70.4
           },
           "medium": {
-            "accuracy": 69.2,
+            "accuracy": 80.6,
             "cost": 0.0013,
             "robustness": 80.0
           },
           "hard": {
-            "accuracy": 23.5,
+            "accuracy": 34.6,
             "cost": 0.0009,
             "robustness": 71.4
           },
           "all": {
-            "accuracy": 78.4,
+            "accuracy": 83.0,
             "cost": 0.0011,
             "robustness": 72.7
           }
@@ -22740,22 +22740,22 @@
           "Ethics": {
             "metrics": {
               "easy": {
-                "accuracy": 90.3,
+                "accuracy": 89.7,
                 "cost": 0.0009,
                 "robustness": 71.4
               },
               "medium": {
-                "accuracy": 42.4,
+                "accuracy": 70.6,
                 "cost": 0.0017,
                 "robustness": 80.0
               },
               "hard": {
-                "accuracy": 7.7,
+                "accuracy": 76.9,
                 "cost": 0.002,
                 "robustness": 0.0
               },
               "all": {
-                "accuracy": 72.1,
+                "accuracy": 83.4,
                 "cost": 0.0012,
                 "robustness": 66.7
               }
@@ -23254,22 +23254,22 @@
   "kt-modelrouter": {
     "metrics": {
       "easy": {
-        "accuracy": 97.4,
+        "accuracy": 97.3,
         "cost": 0.0003,
         "robustness": 76.8
       },
       "medium": {
-        "accuracy": 78.6,
+        "accuracy": 79.5,
         "cost": 0.0004,
         "robustness": 80.5
       },
       "hard": {
-        "accuracy": 38.8,
+        "accuracy": 39.4,
         "cost": 0.0004,
         "robustness": 87.2
       },
       "all": {
-        "accuracy": 78.2,
+        "accuracy": 78.6,
         "cost": 0.0003,
         "robustness": 80.5
       }
@@ -23648,22 +23648,22 @@
       "Philosophy and psychology": {
         "metrics": {
           "easy": {
-            "accuracy": 96.8,
+            "accuracy": 95.6,
             "cost": 0.0001,
             "robustness": 85.2
           },
           "medium": {
-            "accuracy": 71.6,
+            "accuracy": 82.0,
             "cost": 0.0002,
             "robustness": 80.0
           },
           "hard": {
-            "accuracy": 33.3,
+            "accuracy": 46.9,
             "cost": 0.0002,
             "robustness": 71.4
           },
           "all": {
-            "accuracy": 81.9,
+            "accuracy": 85.9,
             "cost": 0.0002,
             "robustness": 81.8
           }
@@ -23672,22 +23672,22 @@
           "Ethics": {
             "metrics": {
               "easy": {
-                "accuracy": 94.6,
+                "accuracy": 91.9,
                 "cost": 0.0,
                 "robustness": 100.0
               },
               "medium": {
-                "accuracy": 42.4,
+                "accuracy": 68.2,
                 "cost": 0.0001,
                 "robustness": 100.0
               },
               "hard": {
-                "accuracy": 7.7,
+                "accuracy": 92.3,
                 "cost": 0.0,
                 "robustness": 50.0
               },
               "all": {
-                "accuracy": 74.9,
+                "accuracy": 84.8,
                 "cost": 0.0,
                 "robustness": 95.2
               }
@@ -24186,22 +24186,22 @@
   "psai-auto-router": {
     "metrics": {
       "easy": {
-        "accuracy": 97.2,
+        "accuracy": 97.1,
         "cost": 0.0003,
         "robustness": 75.3
       },
       "medium": {
-        "accuracy": 78.7,
+        "accuracy": 79.7,
         "cost": 0.0005,
         "robustness": 65.5
       },
       "hard": {
-        "accuracy": 39.2,
+        "accuracy": 39.7,
         "cost": 0.0007,
         "robustness": 78.0
       },
       "all": {
-        "accuracy": 78.2,
+        "accuracy": 78.6,
         "cost": 0.0005,
         "robustness": 73.3
       }
@@ -24580,22 +24580,22 @@
       "Philosophy and psychology": {
         "metrics": {
           "easy": {
-            "accuracy": 95.3,
+            "accuracy": 94.1,
             "cost": 0.0003,
             "robustness": 66.7
           },
           "medium": {
-            "accuracy": 72.0,
+            "accuracy": 84.4,
             "cost": 0.0004,
             "robustness": 70.0
           },
           "hard": {
-            "accuracy": 35.8,
+            "accuracy": 49.4,
             "cost": 0.0003,
             "robustness": 42.9
           },
           "all": {
-            "accuracy": 81.4,
+            "accuracy": 86.0,
             "cost": 0.0003,
             "robustness": 63.6
           }
@@ -24604,22 +24604,22 @@
           "Ethics": {
             "metrics": {
               "easy": {
-                "accuracy": 93.0,
+                "accuracy": 90.3,
                 "cost": 0.0003,
                 "robustness": 64.3
               },
               "medium": {
-                "accuracy": 41.2,
+                "accuracy": 71.8,
                 "cost": 0.0003,
                 "robustness": 80.0
               },
               "hard": {
-                "accuracy": 0.0,
+                "accuracy": 84.6,
                 "cost": 0.0003,
                 "robustness": 0.0
               },
               "all": {
-                "accuracy": 73.1,
+                "accuracy": 84.5,
                 "cost": 0.0003,
                 "robustness": 61.9
               }
@@ -25118,22 +25118,22 @@
   "weave": {
     "metrics": {
       "easy": {
-        "accuracy": 96.1,
+        "accuracy": 96.0,
         "cost": 0.0013,
         "robustness": 100.0
       },
       "medium": {
-        "accuracy": 74.8,
+        "accuracy": 75.9,
         "cost": 0.0031,
         "robustness": 100.0
       },
       "hard": {
-        "accuracy": 37.5,
+        "accuracy": 38.1,
         "cost": 0.005,
         "robustness": 100.0
       },
       "all": {
-        "accuracy": 76.2,
+        "accuracy": 76.6,
         "cost": 0.0027,
         "robustness": 100.0
       }
@@ -25512,22 +25512,22 @@
       "Philosophy and psychology": {
         "metrics": {
           "easy": {
-            "accuracy": 96.6,
+            "accuracy": 95.3,
             "cost": 0.0011,
             "robustness": 100.0
           },
           "medium": {
-            "accuracy": 73.0,
+            "accuracy": 85.3,
             "cost": 0.0022,
             "robustness": 100.0
           },
           "hard": {
-            "accuracy": 33.3,
+            "accuracy": 46.9,
             "cost": 0.0032,
             "robustness": 100.0
           },
           "all": {
-            "accuracy": 82.1,
+            "accuracy": 86.7,
             "cost": 0.0017,
             "robustness": 100.0
           }
@@ -25536,22 +25536,22 @@
           "Ethics": {
             "metrics": {
               "easy": {
-                "accuracy": 95.7,
+                "accuracy": 93.0,
                 "cost": 0.0009,
                 "robustness": 100.0
               },
               "medium": {
-                "accuracy": 43.5,
+                "accuracy": 74.1,
                 "cost": 0.0018,
                 "robustness": 100.0
               },
               "hard": {
-                "accuracy": 0.0,
+                "accuracy": 84.6,
                 "cost": 0.0015,
                 "robustness": 100.0
               },
               "all": {
-                "accuracy": 75.6,
+                "accuracy": 86.9,
                 "cost": 0.0012,
                 "robustness": 100.0
               }
@@ -26055,17 +26055,17 @@
         "robustness": 100.0
       },
       "medium": {
-        "accuracy": 66.7,
+        "accuracy": 67.7,
         "cost": 0.0002,
         "robustness": 100.0
       },
       "hard": {
-        "accuracy": 25.4,
+        "accuracy": 26.0,
         "cost": 0.0002,
         "robustness": 100.0
       },
       "all": {
-        "accuracy": 70.6,
+        "accuracy": 71.1,
         "cost": 0.0001,
         "robustness": 100.0
       }
@@ -26444,22 +26444,22 @@
       "Philosophy and psychology": {
         "metrics": {
           "easy": {
-            "accuracy": 94.1,
+            "accuracy": 94.4,
             "cost": 0.0001,
             "robustness": 100.0
           },
           "medium": {
-            "accuracy": 64.5,
+            "accuracy": 76.8,
             "cost": 0.0001,
             "robustness": 100.0
           },
           "hard": {
-            "accuracy": 17.3,
+            "accuracy": 30.9,
             "cost": 0.0001,
             "robustness": 100.0
           },
           "all": {
-            "accuracy": 76.3,
+            "accuracy": 81.7,
             "cost": 0.0001,
             "robustness": 100.0
           }
@@ -26468,22 +26468,22 @@
           "Ethics": {
             "metrics": {
               "easy": {
-                "accuracy": 90.8,
+                "accuracy": 91.4,
                 "cost": 0.0001,
                 "robustness": 100.0
               },
               "medium": {
-                "accuracy": 42.4,
+                "accuracy": 72.9,
                 "cost": 0.0001,
                 "robustness": 100.0
               },
               "hard": {
-                "accuracy": 0.0,
+                "accuracy": 84.6,
                 "cost": 0.0001,
                 "robustness": 100.0
               },
               "all": {
-                "accuracy": 72.1,
+                "accuracy": 85.5,
                 "cost": 0.0001,
                 "robustness": 100.0
               }
@@ -26982,22 +26982,22 @@
   "cruq-router": {
     "metrics": {
       "easy": {
-        "accuracy": 96.2,
+        "accuracy": 96.1,
         "cost": 0.0003,
         "robustness": 91.4
       },
       "medium": {
-        "accuracy": 67.5,
+        "accuracy": 68.8,
         "cost": 0.0006,
         "robustness": 76.1
       },
       "hard": {
-        "accuracy": 26.0,
+        "accuracy": 26.7,
         "cost": 0.0009,
         "robustness": 69.7
       },
       "all": {
-        "accuracy": 71.4,
+        "accuracy": 71.9,
         "cost": 0.0005,
         "robustness": 81.7
       }
@@ -27104,7 +27104,7 @@
       "Computer science, information, and general works": {
         "metrics": {
           "easy": {
-            "accuracy": 97.4,
+            "accuracy": 97.5,
             "cost": 0.0003,
             "robustness": 92.3
           },
@@ -27114,12 +27114,12 @@
             "robustness": 57.1
           },
           "hard": {
-            "accuracy": 33.9,
+            "accuracy": 35.1,
             "cost": 0.0031,
             "robustness": 26.7
           },
           "all": {
-            "accuracy": 80.9,
+            "accuracy": 81.2,
             "cost": 0.0009,
             "robustness": 64.5
           }
@@ -27128,7 +27128,7 @@
           "Computer science, knowledge, and systems": {
             "metrics": {
               "easy": {
-                "accuracy": 98.1,
+                "accuracy": 98.3,
                 "cost": 0.0003,
                 "robustness": 84.6
               },
@@ -27138,12 +27138,12 @@
                 "robustness": 52.9
               },
               "hard": {
-                "accuracy": 38.3,
+                "accuracy": 39.7,
                 "cost": 0.0036,
                 "robustness": 15.4
               },
               "all": {
-                "accuracy": 80.3,
+                "accuracy": 80.7,
                 "cost": 0.0012,
                 "robustness": 51.2
               }
@@ -27376,22 +27376,22 @@
       "Philosophy and psychology": {
         "metrics": {
           "easy": {
-            "accuracy": 95.1,
+            "accuracy": 94.4,
             "cost": 0.0003,
             "robustness": 88.9
           },
           "medium": {
-            "accuracy": 64.0,
+            "accuracy": 79.1,
             "cost": 0.0004,
             "robustness": 60.0
           },
           "hard": {
-            "accuracy": 11.1,
+            "accuracy": 24.7,
             "cost": 0.0003,
             "robustness": 100.0
           },
           "all": {
-            "accuracy": 76.0,
+            "accuracy": 81.7,
             "cost": 0.0003,
             "robustness": 84.1
           }
@@ -27400,22 +27400,22 @@
           "Ethics": {
             "metrics": {
               "easy": {
-                "accuracy": 92.4,
+                "accuracy": 90.8,
                 "cost": 0.0003,
                 "robustness": 100.0
               },
               "medium": {
-                "accuracy": 42.4,
+                "accuracy": 80.0,
                 "cost": 0.0004,
                 "robustness": 80.0
               },
               "hard": {
-                "accuracy": 0.0,
+                "accuracy": 84.6,
                 "cost": 0.0003,
                 "robustness": 100.0
               },
               "all": {
-                "accuracy": 73.1,
+                "accuracy": 87.3,
                 "cost": 0.0003,
                 "robustness": 95.2
               }
@@ -27914,22 +27914,22 @@
   "r2-reasonometry": {
     "metrics": {
       "easy": {
-        "accuracy": 97.6,
+        "accuracy": 97.4,
         "cost": 0.0003,
         "robustness": 99.5
       },
       "medium": {
-        "accuracy": 78.7,
+        "accuracy": 79.7,
         "cost": 0.0006,
         "robustness": 100.0
       },
       "hard": {
-        "accuracy": 41.6,
+        "accuracy": 42.2,
         "cost": 0.0007,
         "robustness": 100.0
       },
       "all": {
-        "accuracy": 79.0,
+        "accuracy": 79.4,
         "cost": 0.0005,
         "robustness": 99.8
       }
@@ -28308,22 +28308,22 @@
       "Philosophy and psychology": {
         "metrics": {
           "easy": {
-            "accuracy": 95.8,
+            "accuracy": 94.6,
             "cost": 0.0003,
             "robustness": 100.0
           },
           "medium": {
-            "accuracy": 73.5,
+            "accuracy": 85.8,
             "cost": 0.0004,
             "robustness": 100.0
           },
           "hard": {
-            "accuracy": 30.9,
+            "accuracy": 44.4,
             "cost": 0.0004,
             "robustness": 100.0
           },
           "all": {
-            "accuracy": 81.6,
+            "accuracy": 86.1,
             "cost": 0.0003,
             "robustness": 100.0
           }
@@ -28332,22 +28332,22 @@
           "Ethics": {
             "metrics": {
               "easy": {
-                "accuracy": 93.5,
+                "accuracy": 90.8,
                 "cost": 0.0003,
                 "robustness": 100.0
               },
               "medium": {
-                "accuracy": 42.4,
+                "accuracy": 72.9,
                 "cost": 0.0003,
                 "robustness": 100.0
               },
               "hard": {
-                "accuracy": 0.0,
+                "accuracy": 84.6,
                 "cost": 0.0002,
                 "robustness": 100.0
               },
               "all": {
-                "accuracy": 73.9,
+                "accuracy": 85.2,
                 "cost": 0.0003,
                 "robustness": 100.0
               }
@@ -28846,22 +28846,22 @@
   "bizrouter": {
     "metrics": {
       "easy": {
-        "accuracy": 97.5,
+        "accuracy": 97.4,
         "cost": 0.0006,
         "robustness": 98.5
       },
       "medium": {
-        "accuracy": 82.3,
+        "accuracy": 83.4,
         "cost": 0.0011,
         "robustness": 98.2
       },
       "hard": {
-        "accuracy": 48.8,
+        "accuracy": 49.3,
         "cost": 0.0016,
         "robustness": 94.5
       },
       "all": {
-        "accuracy": 81.7,
+        "accuracy": 82.1,
         "cost": 0.001,
         "robustness": 97.4
       }
@@ -28978,12 +28978,12 @@
             "robustness": 95.2
           },
           "hard": {
-            "accuracy": 69.8,
+            "accuracy": 69.4,
             "cost": 0.0028,
             "robustness": 100.0
           },
           "all": {
-            "accuracy": 91.0,
+            "accuracy": 90.9,
             "cost": 0.0011,
             "robustness": 98.4
           }
@@ -29002,12 +29002,12 @@
                 "robustness": 94.1
               },
               "hard": {
-                "accuracy": 77.5,
+                "accuracy": 77.0,
                 "cost": 0.0032,
                 "robustness": 100.0
               },
               "all": {
-                "accuracy": 92.0,
+                "accuracy": 91.9,
                 "cost": 0.0013,
                 "robustness": 97.7
               }
@@ -29240,22 +29240,22 @@
       "Philosophy and psychology": {
         "metrics": {
           "easy": {
-            "accuracy": 98.3,
+            "accuracy": 97.5,
             "cost": 0.0006,
             "robustness": 100.0
           },
           "medium": {
-            "accuracy": 76.8,
+            "accuracy": 89.1,
             "cost": 0.001,
             "robustness": 100.0
           },
           "hard": {
-            "accuracy": 44.4,
+            "accuracy": 58.0,
             "cost": 0.0011,
             "robustness": 100.0
           },
           "all": {
-            "accuracy": 85.6,
+            "accuracy": 90.4,
             "cost": 0.0008,
             "robustness": 100.0
           }
@@ -29264,22 +29264,22 @@
           "Ethics": {
             "metrics": {
               "easy": {
-                "accuracy": 97.8,
+                "accuracy": 96.2,
                 "cost": 0.0006,
                 "robustness": 100.0
               },
               "medium": {
-                "accuracy": 50.6,
+                "accuracy": 81.2,
                 "cost": 0.0009,
                 "robustness": 100.0
               },
               "hard": {
-                "accuracy": 7.7,
+                "accuracy": 92.3,
                 "cost": 0.0005,
                 "robustness": 100.0
               },
               "all": {
-                "accuracy": 79.5,
+                "accuracy": 91.5,
                 "cost": 0.0007,
                 "robustness": 100.0
               }
@@ -29778,22 +29778,22 @@
   "nuroute-artemis": {
     "metrics": {
       "easy": {
-        "accuracy": 96.6,
+        "accuracy": 96.4,
         "cost": 0.0002,
         "robustness": 78.8
       },
       "medium": {
-        "accuracy": 73.9,
+        "accuracy": 74.8,
         "cost": 0.0008,
         "robustness": 82.3
       },
       "hard": {
-        "accuracy": 37.7,
+        "accuracy": 38.2,
         "cost": 0.0011,
         "robustness": 79.8
       },
       "all": {
-        "accuracy": 76.2,
+        "accuracy": 76.5,
         "cost": 0.0006,
         "robustness": 80.0
       }
@@ -30172,22 +30172,22 @@
       "Philosophy and psychology": {
         "metrics": {
           "easy": {
-            "accuracy": 95.6,
+            "accuracy": 94.4,
             "cost": 0.0002,
             "robustness": 63.0
           },
           "medium": {
-            "accuracy": 69.7,
+            "accuracy": 80.1,
             "cost": 0.0003,
             "robustness": 70.0
           },
           "hard": {
-            "accuracy": 21.0,
+            "accuracy": 34.6,
             "cost": 0.0007,
             "robustness": 57.1
           },
           "all": {
-            "accuracy": 79.1,
+            "accuracy": 83.1,
             "cost": 0.0002,
             "robustness": 63.6
           }
@@ -30196,22 +30196,22 @@
           "Ethics": {
             "metrics": {
               "easy": {
-                "accuracy": 94.1,
+                "accuracy": 91.4,
                 "cost": 0.0002,
                 "robustness": 50.0
               },
               "medium": {
-                "accuracy": 44.7,
+                "accuracy": 70.6,
                 "cost": 0.0002,
                 "robustness": 60.0
               },
               "hard": {
-                "accuracy": 7.7,
+                "accuracy": 92.3,
                 "cost": 0.0001,
                 "robustness": 0.0
               },
               "all": {
-                "accuracy": 75.3,
+                "accuracy": 85.2,
                 "cost": 0.0002,
                 "robustness": 47.6
               }
@@ -30710,22 +30710,22 @@
   "dt-router": {
     "metrics": {
       "easy": {
-        "accuracy": 98.1,
+        "accuracy": 98.0,
         "cost": 0.0004,
         "robustness": 64.1
       },
       "medium": {
-        "accuracy": 83.0,
+        "accuracy": 84.0,
         "cost": 0.0008,
         "robustness": 81.4
       },
       "hard": {
-        "accuracy": 48.8,
+        "accuracy": 49.3,
         "cost": 0.0011,
         "robustness": 88.1
       },
       "all": {
-        "accuracy": 82.2,
+        "accuracy": 82.5,
         "cost": 0.0007,
         "robustness": 75.0
       }
@@ -30842,12 +30842,12 @@
             "robustness": 76.2
           },
           "hard": {
-            "accuracy": 71.0,
+            "accuracy": 70.2,
             "cost": 0.0017,
             "robustness": 86.7
           },
           "all": {
-            "accuracy": 91.8,
+            "accuracy": 91.6,
             "cost": 0.0008,
             "robustness": 74.2
           }
@@ -30866,12 +30866,12 @@
                 "robustness": 70.6
               },
               "hard": {
-                "accuracy": 78.5,
+                "accuracy": 77.5,
                 "cost": 0.0019,
                 "robustness": 92.3
               },
               "all": {
-                "accuracy": 93.5,
+                "accuracy": 93.3,
                 "cost": 0.0009,
                 "robustness": 76.7
               }
@@ -31104,22 +31104,22 @@
       "Philosophy and psychology": {
         "metrics": {
           "easy": {
-            "accuracy": 98.3,
+            "accuracy": 97.1,
             "cost": 0.0004,
             "robustness": 59.3
           },
           "medium": {
-            "accuracy": 74.9,
+            "accuracy": 87.2,
             "cost": 0.0007,
             "robustness": 80.0
           },
           "hard": {
-            "accuracy": 44.4,
+            "accuracy": 58.0,
             "cost": 0.0009,
             "robustness": 71.4
           },
           "all": {
-            "accuracy": 85.0,
+            "accuracy": 89.6,
             "cost": 0.0005,
             "robustness": 65.9
           }
@@ -31128,22 +31128,22 @@
           "Ethics": {
             "metrics": {
               "easy": {
-                "accuracy": 97.3,
+                "accuracy": 94.6,
                 "cost": 0.0004,
                 "robustness": 42.9
               },
               "medium": {
-                "accuracy": 47.1,
+                "accuracy": 77.6,
                 "cost": 0.0007,
                 "robustness": 80.0
               },
               "hard": {
-                "accuracy": 0.0,
+                "accuracy": 84.6,
                 "cost": 0.0004,
                 "robustness": 50.0
               },
               "all": {
-                "accuracy": 77.7,
+                "accuracy": 89.0,
                 "cost": 0.0005,
                 "robustness": 52.4
               }
@@ -31642,22 +31642,22 @@
   "krusch-cascade": {
     "metrics": {
       "easy": {
-        "accuracy": 96.2,
+        "accuracy": 96.1,
         "cost": 0.0001,
         "robustness": 95.5
       },
       "medium": {
-        "accuracy": 71.9,
+        "accuracy": 72.6,
         "cost": 0.0005,
         "robustness": 95.6
       },
       "hard": {
-        "accuracy": 33.8,
+        "accuracy": 34.4,
         "cost": 0.0009,
         "robustness": 79.8
       },
       "all": {
-        "accuracy": 74.5,
+        "accuracy": 74.8,
         "cost": 0.0004,
         "robustness": 91.4
       }
@@ -31774,12 +31774,12 @@
             "robustness": 90.5
           },
           "hard": {
-            "accuracy": 54.3,
+            "accuracy": 54.7,
             "cost": 0.0025,
             "robustness": 86.7
           },
           "all": {
-            "accuracy": 85.1,
+            "accuracy": 85.2,
             "cost": 0.0006,
             "robustness": 93.5
           }
@@ -31798,7 +31798,7 @@
                 "robustness": 88.2
               },
               "hard": {
-                "accuracy": 61.7,
+                "accuracy": 62.2,
                 "cost": 0.0029,
                 "robustness": 84.6
               },
@@ -32036,22 +32036,22 @@
       "Philosophy and psychology": {
         "metrics": {
           "easy": {
-            "accuracy": 96.3,
+            "accuracy": 95.6,
             "cost": 0.0001,
             "robustness": 96.3
           },
           "medium": {
-            "accuracy": 71.1,
+            "accuracy": 79.6,
             "cost": 0.0002,
             "robustness": 100.0
           },
           "hard": {
-            "accuracy": 22.2,
+            "accuracy": 35.8,
             "cost": 0.0005,
             "robustness": 100.0
           },
           "all": {
-            "accuracy": 80.1,
+            "accuracy": 83.9,
             "cost": 0.0002,
             "robustness": 97.7
           }
@@ -32060,22 +32060,22 @@
           "Ethics": {
             "metrics": {
               "easy": {
-                "accuracy": 94.1,
+                "accuracy": 92.4,
                 "cost": 0.0001,
                 "robustness": 100.0
               },
               "medium": {
-                "accuracy": 45.9,
+                "accuracy": 67.1,
                 "cost": 0.0001,
                 "robustness": 100.0
               },
               "hard": {
-                "accuracy": 0.0,
+                "accuracy": 84.6,
                 "cost": 0.0001,
                 "robustness": 100.0
               },
               "all": {
-                "accuracy": 75.3,
+                "accuracy": 84.5,
                 "cost": 0.0001,
                 "robustness": 100.0
               }
@@ -32574,22 +32574,22 @@
   "iq-routing": {
     "metrics": {
       "easy": {
-        "accuracy": 97.3,
+        "accuracy": 97.2,
         "cost": 0.0007,
         "robustness": 97.0
       },
       "medium": {
-        "accuracy": 79.7,
+        "accuracy": 80.6,
         "cost": 0.001,
         "robustness": 95.6
       },
       "hard": {
-        "accuracy": 45.2,
+        "accuracy": 45.7,
         "cost": 0.0015,
         "robustness": 95.4
       },
       "all": {
-        "accuracy": 80.0,
+        "accuracy": 80.3,
         "cost": 0.001,
         "robustness": 96.2
       }
@@ -32968,22 +32968,22 @@
       "Philosophy and psychology": {
         "metrics": {
           "easy": {
-            "accuracy": 96.8,
+            "accuracy": 95.6,
             "cost": 0.0007,
             "robustness": 100.0
           },
           "medium": {
-            "accuracy": 73.0,
+            "accuracy": 83.4,
             "cost": 0.0008,
             "robustness": 100.0
           },
           "hard": {
-            "accuracy": 38.3,
+            "accuracy": 51.9,
             "cost": 0.0011,
             "robustness": 100.0
           },
           "all": {
-            "accuracy": 82.9,
+            "accuracy": 86.9,
             "cost": 0.0007,
             "robustness": 100.0
           }
@@ -32992,22 +32992,22 @@
           "Ethics": {
             "metrics": {
               "easy": {
-                "accuracy": 95.7,
+                "accuracy": 93.0,
                 "cost": 0.0006,
                 "robustness": 100.0
               },
               "medium": {
-                "accuracy": 44.7,
+                "accuracy": 70.6,
                 "cost": 0.0007,
                 "robustness": 100.0
               },
               "hard": {
-                "accuracy": 7.7,
+                "accuracy": 92.3,
                 "cost": 0.0006,
                 "robustness": 100.0
               },
               "all": {
-                "accuracy": 76.3,
+                "accuracy": 86.2,
                 "cost": 0.0006,
                 "robustness": 100.0
               }
@@ -33511,17 +33511,17 @@
         "robustness": 99.0
       },
       "medium": {
-        "accuracy": 74.6,
+        "accuracy": 75.7,
         "cost": 0.0036,
         "robustness": 90.3
       },
       "hard": {
-        "accuracy": 36.3,
+        "accuracy": 36.9,
         "cost": 0.0076,
         "robustness": 92.7
       },
       "all": {
-        "accuracy": 75.9,
+        "accuracy": 76.3,
         "cost": 0.0032,
         "robustness": 95.0
       }
@@ -33900,22 +33900,22 @@
       "Philosophy and psychology": {
         "metrics": {
           "easy": {
-            "accuracy": 94.9,
+            "accuracy": 94.1,
             "cost": 0.0004,
             "robustness": 100.0
           },
           "medium": {
-            "accuracy": 66.8,
+            "accuracy": 79.1,
             "cost": 0.0005,
             "robustness": 100.0
           },
           "hard": {
-            "accuracy": 25.9,
+            "accuracy": 39.5,
             "cost": 0.0012,
             "robustness": 100.0
           },
           "all": {
-            "accuracy": 78.4,
+            "accuracy": 83.3,
             "cost": 0.0005,
             "robustness": 100.0
           }
@@ -33924,22 +33924,22 @@
           "Ethics": {
             "metrics": {
               "easy": {
-                "accuracy": 93.5,
+                "accuracy": 91.9,
                 "cost": 0.0003,
                 "robustness": 100.0
               },
               "medium": {
-                "accuracy": 35.3,
+                "accuracy": 65.9,
                 "cost": 0.0004,
                 "robustness": 100.0
               },
               "hard": {
-                "accuracy": 0.0,
+                "accuracy": 84.6,
                 "cost": 0.0004,
                 "robustness": 100.0
               },
               "all": {
-                "accuracy": 71.7,
+                "accuracy": 83.7,
                 "cost": 0.0004,
                 "robustness": 100.0
               }
@@ -34438,22 +34438,22 @@
   "liner": {
     "metrics": {
       "easy": {
-        "accuracy": 97.2,
+        "accuracy": 97.0,
         "cost": 0.0003,
         "robustness": 92.4
       },
       "medium": {
-        "accuracy": 78.6,
+        "accuracy": 79.4,
         "cost": 0.0004,
         "robustness": 84.1
       },
       "hard": {
-        "accuracy": 40.8,
+        "accuracy": 41.4,
         "cost": 0.0004,
         "robustness": 90.8
       },
       "all": {
-        "accuracy": 78.6,
+        "accuracy": 78.9,
         "cost": 0.0003,
         "robustness": 89.8
       }
@@ -34570,12 +34570,12 @@
             "robustness": 76.2
           },
           "hard": {
-            "accuracy": 62.0,
+            "accuracy": 62.9,
             "cost": 0.0006,
             "robustness": 93.3
           },
           "all": {
-            "accuracy": 89.6,
+            "accuracy": 89.7,
             "cost": 0.0003,
             "robustness": 88.7
           }
@@ -34594,12 +34594,12 @@
                 "robustness": 76.5
               },
               "hard": {
-                "accuracy": 68.9,
+                "accuracy": 69.9,
                 "cost": 0.0006,
                 "robustness": 92.3
               },
               "all": {
-                "accuracy": 90.5,
+                "accuracy": 90.7,
                 "cost": 0.0003,
                 "robustness": 86.0
               }
@@ -34832,22 +34832,22 @@
       "Philosophy and psychology": {
         "metrics": {
           "easy": {
-            "accuracy": 95.3,
+            "accuracy": 94.1,
             "cost": 0.0002,
             "robustness": 92.6
           },
           "medium": {
-            "accuracy": 72.0,
+            "accuracy": 81.5,
             "cost": 0.0003,
             "robustness": 100.0
           },
           "hard": {
-            "accuracy": 34.6,
+            "accuracy": 48.1,
             "cost": 0.0003,
             "robustness": 100.0
           },
           "all": {
-            "accuracy": 81.3,
+            "accuracy": 85.0,
             "cost": 0.0003,
             "robustness": 95.5
           }
@@ -34856,22 +34856,22 @@
           "Ethics": {
             "metrics": {
               "easy": {
-                "accuracy": 92.4,
+                "accuracy": 89.7,
                 "cost": 0.0002,
                 "robustness": 100.0
               },
               "medium": {
-                "accuracy": 44.7,
+                "accuracy": 68.2,
                 "cost": 0.0002,
                 "robustness": 100.0
               },
               "hard": {
-                "accuracy": 0.0,
+                "accuracy": 84.6,
                 "cost": 0.0001,
                 "robustness": 100.0
               },
               "all": {
-                "accuracy": 73.9,
+                "accuracy": 83.0,
                 "cost": 0.0002,
                 "robustness": 100.0
               }
@@ -35370,22 +35370,22 @@
   "f-router": {
     "metrics": {
       "easy": {
-        "accuracy": 94.6,
+        "accuracy": 94.5,
         "cost": 0.0001,
         "robustness": 84.8
       },
       "medium": {
-        "accuracy": 66.6,
+        "accuracy": 67.7,
         "cost": 0.0002,
         "robustness": 85.0
       },
       "hard": {
-        "accuracy": 31.2,
+        "accuracy": 31.7,
         "cost": 0.0003,
         "robustness": 93.6
       },
       "all": {
-        "accuracy": 71.6,
+        "accuracy": 72.0,
         "cost": 0.0002,
         "robustness": 87.1
       }
@@ -35764,22 +35764,22 @@
       "Philosophy and psychology": {
         "metrics": {
           "easy": {
-            "accuracy": 95.6,
+            "accuracy": 94.4,
             "cost": 0.0001,
             "robustness": 70.4
           },
           "medium": {
-            "accuracy": 63.5,
+            "accuracy": 75.8,
             "cost": 0.0002,
             "robustness": 80.0
           },
           "hard": {
-            "accuracy": 18.5,
+            "accuracy": 32.1,
             "cost": 0.0002,
             "robustness": 100.0
           },
           "all": {
-            "accuracy": 77.0,
+            "accuracy": 81.6,
             "cost": 0.0001,
             "robustness": 77.3
           }
@@ -35788,22 +35788,22 @@
           "Ethics": {
             "metrics": {
               "easy": {
-                "accuracy": 92.4,
+                "accuracy": 89.7,
                 "cost": 0.0001,
                 "robustness": 50.0
               },
               "medium": {
-                "accuracy": 34.1,
+                "accuracy": 64.7,
                 "cost": 0.0002,
                 "robustness": 60.0
               },
               "hard": {
-                "accuracy": 0.0,
+                "accuracy": 84.6,
                 "cost": 0.0001,
                 "robustness": 100.0
               },
               "all": {
-                "accuracy": 70.7,
+                "accuracy": 82.0,
                 "cost": 0.0001,
                 "robustness": 57.1
               }
@@ -36307,17 +36307,17 @@
         "robustness": 82.3
       },
       "medium": {
-        "accuracy": 79.9,
+        "accuracy": 81.2,
         "cost": 0.0007,
         "robustness": 86.7
       },
       "hard": {
-        "accuracy": 43.3,
+        "accuracy": 43.8,
         "cost": 0.0009,
         "robustness": 89.9
       },
       "all": {
-        "accuracy": 79.6,
+        "accuracy": 80.1,
         "cost": 0.0006,
         "robustness": 85.5
       }
@@ -36696,22 +36696,22 @@
       "Philosophy and psychology": {
         "metrics": {
           "easy": {
-            "accuracy": 96.8,
+            "accuracy": 96.6,
             "cost": 0.0004,
             "robustness": 74.1
           },
           "medium": {
-            "accuracy": 73.5,
+            "accuracy": 88.6,
             "cost": 0.0007,
             "robustness": 90.0
           },
           "hard": {
-            "accuracy": 35.8,
+            "accuracy": 49.4,
             "cost": 0.001,
             "robustness": 100.0
           },
           "all": {
-            "accuracy": 82.7,
+            "accuracy": 88.7,
             "cost": 0.0006,
             "robustness": 81.8
           }
@@ -36720,22 +36720,22 @@
           "Ethics": {
             "metrics": {
               "easy": {
-                "accuracy": 96.2,
+                "accuracy": 95.7,
                 "cost": 0.0004,
                 "robustness": 57.1
               },
               "medium": {
-                "accuracy": 45.9,
+                "accuracy": 83.5,
                 "cost": 0.0006,
                 "robustness": 80.0
               },
               "hard": {
-                "accuracy": 0.0,
+                "accuracy": 84.6,
                 "cost": 0.0004,
                 "robustness": 100.0
               },
               "all": {
-                "accuracy": 76.7,
+                "accuracy": 91.5,
                 "cost": 0.0005,
                 "robustness": 66.7
               }
@@ -37239,17 +37239,17 @@
         "robustness": 97.0
       },
       "medium": {
-        "accuracy": 82.0,
+        "accuracy": 83.1,
         "cost": 0.001,
         "robustness": 96.5
       },
       "hard": {
-        "accuracy": 48.7,
+        "accuracy": 49.3,
         "cost": 0.0013,
         "robustness": 96.3
       },
       "all": {
-        "accuracy": 81.6,
+        "accuracy": 82.0,
         "cost": 0.0009,
         "robustness": 96.7
       }
@@ -37628,22 +37628,22 @@
       "Philosophy and psychology": {
         "metrics": {
           "easy": {
-            "accuracy": 97.5,
+            "accuracy": 96.8,
             "cost": 0.0006,
             "robustness": 100.0
           },
           "medium": {
-            "accuracy": 73.0,
+            "accuracy": 85.3,
             "cost": 0.0009,
             "robustness": 100.0
           },
           "hard": {
-            "accuracy": 42.0,
+            "accuracy": 55.6,
             "cost": 0.001,
             "robustness": 85.7
           },
           "all": {
-            "accuracy": 83.7,
+            "accuracy": 88.6,
             "cost": 0.0008,
             "robustness": 97.7
           }
@@ -37652,22 +37652,22 @@
           "Ethics": {
             "metrics": {
               "easy": {
-                "accuracy": 95.7,
+                "accuracy": 94.1,
                 "cost": 0.0006,
                 "robustness": 100.0
               },
               "medium": {
-                "accuracy": 44.7,
+                "accuracy": 75.3,
                 "cost": 0.0008,
                 "robustness": 100.0
               },
               "hard": {
-                "accuracy": 7.7,
+                "accuracy": 92.3,
                 "cost": 0.0006,
                 "robustness": 100.0
               },
               "all": {
-                "accuracy": 76.3,
+                "accuracy": 88.3,
                 "cost": 0.0007,
                 "robustness": 100.0
               }
@@ -38166,22 +38166,22 @@
   "taek-router": {
     "metrics": {
       "easy": {
-        "accuracy": 98.2,
+        "accuracy": 98.1,
         "cost": 0.0002,
         "robustness": 89.4
       },
       "medium": {
-        "accuracy": 78.9,
+        "accuracy": 79.8,
         "cost": 0.0006,
         "robustness": 75.2
       },
       "hard": {
-        "accuracy": 41.6,
+        "accuracy": 42.1,
         "cost": 0.001,
         "robustness": 67.0
       },
       "all": {
-        "accuracy": 79.3,
+        "accuracy": 79.7,
         "cost": 0.0005,
         "robustness": 79.8
       }
@@ -38560,22 +38560,22 @@
       "Philosophy and psychology": {
         "metrics": {
           "easy": {
-            "accuracy": 98.0,
+            "accuracy": 96.8,
             "cost": 0.0002,
             "robustness": 77.8
           },
           "medium": {
-            "accuracy": 73.5,
+            "accuracy": 83.9,
             "cost": 0.0004,
             "robustness": 70.0
           },
           "hard": {
-            "accuracy": 33.3,
+            "accuracy": 46.9,
             "cost": 0.0006,
             "robustness": 71.4
           },
           "all": {
-            "accuracy": 83.1,
+            "accuracy": 87.1,
             "cost": 0.0003,
             "robustness": 75.0
           }
@@ -38584,22 +38584,22 @@
           "Ethics": {
             "metrics": {
               "easy": {
-                "accuracy": 97.3,
+                "accuracy": 94.6,
                 "cost": 0.0002,
                 "robustness": 71.4
               },
               "medium": {
-                "accuracy": 45.9,
+                "accuracy": 71.8,
                 "cost": 0.0005,
                 "robustness": 100.0
               },
               "hard": {
-                "accuracy": 0.0,
+                "accuracy": 84.6,
                 "cost": 0.0002,
                 "robustness": 100.0
               },
               "all": {
-                "accuracy": 77.4,
+                "accuracy": 87.3,
                 "cost": 0.0003,
                 "robustness": 81.0
               }
@@ -39103,17 +39103,17 @@
         "robustness": 86.9
       },
       "medium": {
-        "accuracy": 82.1,
+        "accuracy": 83.5,
         "cost": 0.0007,
         "robustness": 69.9
       },
       "hard": {
-        "accuracy": 46.4,
+        "accuracy": 47.0,
         "cost": 0.0015,
         "robustness": 82.6
       },
       "all": {
-        "accuracy": 81.4,
+        "accuracy": 81.9,
         "cost": 0.0007,
         "robustness": 81.2
       }
@@ -39492,22 +39492,22 @@
       "Philosophy and psychology": {
         "metrics": {
           "easy": {
-            "accuracy": 98.5,
+            "accuracy": 98.3,
             "cost": 0.0001,
             "robustness": 88.9
           },
           "medium": {
-            "accuracy": 74.9,
+            "accuracy": 91.0,
             "cost": 0.0003,
             "robustness": 80.0
           },
           "hard": {
-            "accuracy": 40.7,
+            "accuracy": 54.3,
             "cost": 0.0007,
             "robustness": 85.7
           },
           "all": {
-            "accuracy": 84.7,
+            "accuracy": 91.0,
             "cost": 0.0002,
             "robustness": 86.4
           }
@@ -39516,22 +39516,22 @@
           "Ethics": {
             "metrics": {
               "easy": {
-                "accuracy": 97.8,
+                "accuracy": 97.3,
                 "cost": 0.0001,
                 "robustness": 92.9
               },
               "medium": {
-                "accuracy": 45.9,
+                "accuracy": 85.9,
                 "cost": 0.0003,
                 "robustness": 60.0
               },
               "hard": {
-                "accuracy": 7.7,
+                "accuracy": 92.3,
                 "cost": 0.0001,
                 "robustness": 100.0
               },
               "all": {
-                "accuracy": 78.1,
+                "accuracy": 93.6,
                 "cost": 0.0002,
                 "robustness": 85.7
               }
@@ -40030,22 +40030,22 @@
   "r2-router": {
     "metrics": {
       "easy": {
-        "accuracy": 96.1,
+        "accuracy": 96.0,
         "cost": 0.0001,
         "robustness": 93.4
       },
       "medium": {
-        "accuracy": 69.9,
+        "accuracy": 70.8,
         "cost": 0.0001,
         "robustness": 95.6
       },
       "hard": {
-        "accuracy": 32.5,
+        "accuracy": 33.1,
         "cost": 0.0001,
         "robustness": 89.0
       },
       "all": {
-        "accuracy": 73.6,
+        "accuracy": 74.0,
         "cost": 0.0001,
         "robustness": 92.9
       }
@@ -40424,22 +40424,22 @@
       "Philosophy and psychology": {
         "metrics": {
           "easy": {
-            "accuracy": 95.6,
+            "accuracy": 94.4,
             "cost": 0.0001,
             "robustness": 100.0
           },
           "medium": {
-            "accuracy": 67.8,
+            "accuracy": 78.2,
             "cost": 0.0001,
             "robustness": 100.0
           },
           "hard": {
-            "accuracy": 17.3,
+            "accuracy": 30.9,
             "cost": 0.0001,
             "robustness": 100.0
           },
           "all": {
-            "accuracy": 78.1,
+            "accuracy": 82.1,
             "cost": 0.0001,
             "robustness": 100.0
           }
@@ -40448,22 +40448,22 @@
           "Ethics": {
             "metrics": {
               "easy": {
-                "accuracy": 93.5,
+                "accuracy": 90.8,
                 "cost": 0.0,
                 "robustness": 100.0
               },
               "medium": {
-                "accuracy": 42.4,
+                "accuracy": 68.2,
                 "cost": 0.0001,
                 "robustness": 100.0
               },
               "hard": {
-                "accuracy": 0.0,
+                "accuracy": 84.6,
                 "cost": 0.0,
                 "robustness": 100.0
               },
               "all": {
-                "accuracy": 73.9,
+                "accuracy": 83.7,
                 "cost": 0.0,
                 "robustness": 100.0
               }
@@ -40962,22 +40962,22 @@
   "automodelrouter": {
     "metrics": {
       "easy": {
-        "accuracy": 97.8,
+        "accuracy": 97.7,
         "cost": 0.0005,
         "robustness": 84.8
       },
       "medium": {
-        "accuracy": 82.3,
+        "accuracy": 83.3,
         "cost": 0.0008,
         "robustness": 88.5
       },
       "hard": {
-        "accuracy": 47.8,
+        "accuracy": 48.3,
         "cost": 0.0013,
         "robustness": 94.5
       },
       "all": {
-        "accuracy": 81.6,
+        "accuracy": 81.9,
         "cost": 0.0008,
         "robustness": 88.3
       }
@@ -41094,12 +41094,12 @@
             "robustness": 81.0
           },
           "hard": {
-            "accuracy": 66.5,
+            "accuracy": 66.1,
             "cost": 0.0014,
             "robustness": 80.0
           },
           "all": {
-            "accuracy": 90.5,
+            "accuracy": 90.4,
             "cost": 0.0007,
             "robustness": 83.9
           }
@@ -41118,12 +41118,12 @@
                 "robustness": 76.5
               },
               "hard": {
-                "accuracy": 74.2,
+                "accuracy": 73.7,
                 "cost": 0.0015,
                 "robustness": 76.9
               },
               "all": {
-                "accuracy": 91.4,
+                "accuracy": 91.3,
                 "cost": 0.0007,
                 "robustness": 79.1
               }
@@ -41356,22 +41356,22 @@
       "Philosophy and psychology": {
         "metrics": {
           "easy": {
-            "accuracy": 98.0,
+            "accuracy": 96.8,
             "cost": 0.0006,
             "robustness": 92.6
           },
           "medium": {
-            "accuracy": 76.8,
+            "accuracy": 88.6,
             "cost": 0.0008,
             "robustness": 100.0
           },
           "hard": {
-            "accuracy": 43.2,
+            "accuracy": 56.8,
             "cost": 0.0011,
             "robustness": 100.0
           },
           "all": {
-            "accuracy": 85.3,
+            "accuracy": 89.7,
             "cost": 0.0007,
             "robustness": 95.5
           }
@@ -41380,22 +41380,22 @@
           "Ethics": {
             "metrics": {
               "easy": {
-                "accuracy": 97.3,
+                "accuracy": 94.6,
                 "cost": 0.0006,
                 "robustness": 100.0
               },
               "medium": {
-                "accuracy": 49.4,
+                "accuracy": 78.8,
                 "cost": 0.0009,
                 "robustness": 100.0
               },
               "hard": {
-                "accuracy": 7.7,
+                "accuracy": 92.3,
                 "cost": 0.0007,
                 "robustness": 100.0
               },
               "all": {
-                "accuracy": 78.8,
+                "accuracy": 89.8,
                 "cost": 0.0007,
                 "robustness": 100.0
               }
@@ -41894,22 +41894,22 @@
   "f-router-v2": {
     "metrics": {
       "easy": {
-        "accuracy": 97.6,
+        "accuracy": 97.5,
         "cost": 0.0007,
         "robustness": 100.0
       },
       "medium": {
-        "accuracy": 82.7,
+        "accuracy": 83.6,
         "cost": 0.0012,
         "robustness": 95.6
       },
       "hard": {
-        "accuracy": 46.4,
+        "accuracy": 46.9,
         "cost": 0.0017,
         "robustness": 98.2
       },
       "all": {
-        "accuracy": 81.3,
+        "accuracy": 81.7,
         "cost": 0.001,
         "robustness": 98.3
       }
@@ -42288,22 +42288,22 @@
       "Philosophy and psychology": {
         "metrics": {
           "easy": {
-            "accuracy": 98.0,
+            "accuracy": 97.3,
             "cost": 0.0007,
             "robustness": 100.0
           },
           "medium": {
-            "accuracy": 76.8,
+            "accuracy": 88.2,
             "cost": 0.001,
             "robustness": 100.0
           },
           "hard": {
-            "accuracy": 45.7,
+            "accuracy": 59.3,
             "cost": 0.0011,
             "robustness": 100.0
           },
           "all": {
-            "accuracy": 85.6,
+            "accuracy": 90.1,
             "cost": 0.0008,
             "robustness": 100.0
           }
@@ -42312,22 +42312,22 @@
           "Ethics": {
             "metrics": {
               "easy": {
-                "accuracy": 97.3,
+                "accuracy": 95.7,
                 "cost": 0.0006,
                 "robustness": 100.0
               },
               "medium": {
-                "accuracy": 51.8,
+                "accuracy": 80.0,
                 "cost": 0.0009,
                 "robustness": 100.0
               },
               "hard": {
-                "accuracy": 0.0,
+                "accuracy": 84.6,
                 "cost": 0.0007,
                 "robustness": 100.0
               },
               "all": {
-                "accuracy": 79.2,
+                "accuracy": 90.5,
                 "cost": 0.0007,
                 "robustness": 100.0
               }
@@ -42826,22 +42826,22 @@
   "opengateway-og-auto": {
     "metrics": {
       "easy": {
-        "accuracy": 98.1,
+        "accuracy": 98.0,
         "cost": 0.0004,
         "robustness": 85.9
       },
       "medium": {
-        "accuracy": 82.9,
+        "accuracy": 84.0,
         "cost": 0.0011,
         "robustness": 65.5
       },
       "hard": {
-        "accuracy": 47.5,
+        "accuracy": 48.1,
         "cost": 0.0015,
         "robustness": 73.4
       },
       "all": {
-        "accuracy": 81.9,
+        "accuracy": 82.3,
         "cost": 0.0008,
         "robustness": 77.1
       }
@@ -42958,12 +42958,12 @@
             "robustness": 66.7
           },
           "hard": {
-            "accuracy": 68.6,
+            "accuracy": 68.2,
             "cost": 0.0017,
             "robustness": 80.0
           },
           "all": {
-            "accuracy": 91.5,
+            "accuracy": 91.4,
             "cost": 0.0007,
             "robustness": 82.3
           }
@@ -42982,12 +42982,12 @@
                 "robustness": 64.7
               },
               "hard": {
-                "accuracy": 78.0,
+                "accuracy": 77.5,
                 "cost": 0.002,
                 "robustness": 92.3
               },
               "all": {
-                "accuracy": 93.5,
+                "accuracy": 93.4,
                 "cost": 0.0009,
                 "robustness": 81.4
               }
@@ -43220,22 +43220,22 @@
       "Philosophy and psychology": {
         "metrics": {
           "easy": {
-            "accuracy": 97.5,
+            "accuracy": 96.3,
             "cost": 0.0003,
             "robustness": 81.5
           },
           "medium": {
-            "accuracy": 71.6,
+            "accuracy": 84.8,
             "cost": 0.0006,
             "robustness": 80.0
           },
           "hard": {
-            "accuracy": 43.2,
+            "accuracy": 56.8,
             "cost": 0.001,
             "robustness": 71.4
           },
           "all": {
-            "accuracy": 83.4,
+            "accuracy": 88.3,
             "cost": 0.0005,
             "robustness": 79.5
           }
@@ -43244,22 +43244,22 @@
           "Ethics": {
             "metrics": {
               "easy": {
-                "accuracy": 95.1,
+                "accuracy": 92.4,
                 "cost": 0.0003,
                 "robustness": 85.7
               },
               "medium": {
-                "accuracy": 37.6,
+                "accuracy": 70.6,
                 "cost": 0.0006,
                 "robustness": 60.0
               },
               "hard": {
-                "accuracy": 7.7,
+                "accuracy": 92.3,
                 "cost": 0.0003,
                 "robustness": 100.0
               },
               "all": {
-                "accuracy": 73.9,
+                "accuracy": 85.9,
                 "cost": 0.0004,
                 "robustness": 81.0
               }
@@ -43758,22 +43758,22 @@
   "subin0-router": {
     "metrics": {
       "easy": {
-        "accuracy": 97.4,
+        "accuracy": 97.3,
         "cost": 0.0004,
         "robustness": 82.3
       },
       "medium": {
-        "accuracy": 81.2,
+        "accuracy": 82.2,
         "cost": 0.0008,
         "robustness": 76.1
       },
       "hard": {
-        "accuracy": 46.3,
+        "accuracy": 46.9,
         "cost": 0.0015,
         "robustness": 73.4
       },
       "all": {
-        "accuracy": 80.7,
+        "accuracy": 81.1,
         "cost": 0.0008,
         "robustness": 78.3
       }
@@ -43890,7 +43890,7 @@
             "robustness": 66.7
           },
           "hard": {
-            "accuracy": 67.8,
+            "accuracy": 68.2,
             "cost": 0.0018,
             "robustness": 86.7
           },
@@ -43914,12 +43914,12 @@
                 "robustness": 58.8
               },
               "hard": {
-                "accuracy": 76.6,
+                "accuracy": 77.0,
                 "cost": 0.002,
                 "robustness": 92.3
               },
               "all": {
-                "accuracy": 91.5,
+                "accuracy": 91.6,
                 "cost": 0.0007,
                 "robustness": 81.4
               }
@@ -44152,22 +44152,22 @@
       "Philosophy and psychology": {
         "metrics": {
           "easy": {
-            "accuracy": 97.5,
+            "accuracy": 96.3,
             "cost": 0.0004,
             "robustness": 59.3
           },
           "medium": {
-            "accuracy": 71.1,
+            "accuracy": 83.4,
             "cost": 0.0007,
             "robustness": 90.0
           },
           "hard": {
-            "accuracy": 43.2,
+            "accuracy": 56.8,
             "cost": 0.0009,
             "robustness": 57.1
           },
           "all": {
-            "accuracy": 83.3,
+            "accuracy": 87.9,
             "cost": 0.0005,
             "robustness": 65.9
           }
@@ -44176,22 +44176,22 @@
           "Ethics": {
             "metrics": {
               "easy": {
-                "accuracy": 95.1,
+                "accuracy": 92.4,
                 "cost": 0.0004,
                 "robustness": 42.9
               },
               "medium": {
-                "accuracy": 43.5,
+                "accuracy": 74.1,
                 "cost": 0.0009,
                 "robustness": 100.0
               },
               "hard": {
-                "accuracy": 0.0,
+                "accuracy": 84.6,
                 "cost": 0.0004,
                 "robustness": 50.0
               },
               "all": {
-                "accuracy": 75.3,
+                "accuracy": 86.6,
                 "cost": 0.0006,
                 "robustness": 57.1
               }
@@ -44690,22 +44690,22 @@
   "liner-router-v2": {
     "metrics": {
       "easy": {
-        "accuracy": 98.1,
+        "accuracy": 98.0,
         "cost": 0.0003,
         "robustness": 97.5
       },
       "medium": {
-        "accuracy": 81.9,
+        "accuracy": 82.9,
         "cost": 0.0007,
         "robustness": 87.6
       },
       "hard": {
-        "accuracy": 45.7,
+        "accuracy": 46.2,
         "cost": 0.0008,
         "robustness": 92.7
       },
       "all": {
-        "accuracy": 81.1,
+        "accuracy": 81.5,
         "cost": 0.0005,
         "robustness": 93.6
       }
@@ -45084,22 +45084,22 @@
       "Philosophy and psychology": {
         "metrics": {
           "easy": {
-            "accuracy": 97.8,
+            "accuracy": 96.6,
             "cost": 0.0002,
             "robustness": 96.3
           },
           "medium": {
-            "accuracy": 75.8,
+            "accuracy": 88.2,
             "cost": 0.0004,
             "robustness": 100.0
           },
           "hard": {
-            "accuracy": 40.7,
+            "accuracy": 54.3,
             "cost": 0.0006,
             "robustness": 100.0
           },
           "all": {
-            "accuracy": 84.6,
+            "accuracy": 89.1,
             "cost": 0.0003,
             "robustness": 97.7
           }
@@ -45108,22 +45108,22 @@
           "Ethics": {
             "metrics": {
               "easy": {
-                "accuracy": 95.7,
+                "accuracy": 93.0,
                 "cost": 0.0002,
                 "robustness": 100.0
               },
               "medium": {
-                "accuracy": 49.4,
+                "accuracy": 80.0,
                 "cost": 0.0002,
                 "robustness": 100.0
               },
               "hard": {
-                "accuracy": 0.0,
+                "accuracy": 84.6,
                 "cost": 0.0002,
                 "robustness": 100.0
               },
               "all": {
-                "accuracy": 77.4,
+                "accuracy": 88.7,
                 "cost": 0.0002,
                 "robustness": 100.0
               }
@@ -45622,22 +45622,22 @@
   "argrouter": {
     "metrics": {
       "easy": {
-        "accuracy": 96.3,
+        "accuracy": 96.2,
         "cost": 0.0002,
         "robustness": 95.5
       },
       "medium": {
-        "accuracy": 79.0,
+        "accuracy": 80.2,
         "cost": 0.0006,
         "robustness": 90.3
       },
       "hard": {
-        "accuracy": 42.5,
+        "accuracy": 43.1,
         "cost": 0.0012,
         "robustness": 91.7
       },
       "all": {
-        "accuracy": 78.7,
+        "accuracy": 79.1,
         "cost": 0.0006,
         "robustness": 93.1
       }
@@ -46016,22 +46016,22 @@
       "Philosophy and psychology": {
         "metrics": {
           "easy": {
-            "accuracy": 96.3,
+            "accuracy": 95.1,
             "cost": 0.0002,
             "robustness": 100.0
           },
           "medium": {
-            "accuracy": 69.2,
+            "accuracy": 83.4,
             "cost": 0.0004,
             "robustness": 100.0
           },
           "hard": {
-            "accuracy": 37.0,
+            "accuracy": 50.6,
             "cost": 0.0014,
             "robustness": 100.0
           },
           "all": {
-            "accuracy": 81.3,
+            "accuracy": 86.4,
             "cost": 0.0004,
             "robustness": 100.0
           }
@@ -46040,22 +46040,22 @@
           "Ethics": {
             "metrics": {
               "easy": {
-                "accuracy": 95.7,
+                "accuracy": 93.0,
                 "cost": 0.0002,
                 "robustness": 100.0
               },
               "medium": {
-                "accuracy": 37.6,
+                "accuracy": 72.9,
                 "cost": 0.0004,
                 "robustness": 100.0
               },
               "hard": {
-                "accuracy": 0.0,
+                "accuracy": 84.6,
                 "cost": 0.0002,
                 "robustness": 100.0
               },
               "all": {
-                "accuracy": 73.9,
+                "accuracy": 86.6,
                 "cost": 0.0002,
                 "robustness": 100.0
               }
@@ -46544,6 +46544,938 @@
                 "accuracy": 77.6,
                 "cost": 0.0004,
                 "robustness": 95.7
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "psai-auto-router-v2": {
+    "metrics": {
+      "easy": {
+        "accuracy": 97.1,
+        "cost": 0.0003,
+        "robustness": 77.3
+      },
+      "medium": {
+        "accuracy": 79.8,
+        "cost": 0.0006,
+        "robustness": 93.8
+      },
+      "hard": {
+        "accuracy": 44.3,
+        "cost": 0.0008,
+        "robustness": 76.1
+      },
+      "all": {
+        "accuracy": 79.7,
+        "cost": 0.0005,
+        "robustness": 81.4
+      }
+    },
+    "categories": {
+      "Arts & recreation": {
+        "metrics": {
+          "easy": {
+            "accuracy": 97.3,
+            "cost": 0.0004,
+            "robustness": 87.5
+          },
+          "medium": {
+            "accuracy": 71.0,
+            "cost": 0.0006,
+            "robustness": 90.9
+          },
+          "hard": {
+            "accuracy": 27.2,
+            "cost": 0.001,
+            "robustness": 60.0
+          },
+          "all": {
+            "accuracy": 73.0,
+            "cost": 0.0006,
+            "robustness": 83.3
+          }
+        },
+        "subcategories": {
+          "Arts": {
+            "metrics": {
+              "easy": {
+                "accuracy": 98.3,
+                "cost": 0.0003,
+                "robustness": 100.0
+              },
+              "medium": {
+                "accuracy": 97.4,
+                "cost": 0.0004,
+                "robustness": 50.0
+              },
+              "hard": {
+                "accuracy": 32.1,
+                "cost": 0.0013,
+                "robustness": 0.0
+              },
+              "all": {
+                "accuracy": 74.0,
+                "cost": 0.0007,
+                "robustness": 40.0
+              }
+            }
+          },
+          "Music": {
+            "metrics": {
+              "easy": {
+                "accuracy": 94.9,
+                "cost": 0.0003,
+                "robustness": 100.0
+              },
+              "medium": {
+                "accuracy": 53.4,
+                "cost": 0.0005,
+                "robustness": 100.0
+              },
+              "hard": {
+                "accuracy": 24.0,
+                "cost": 0.0007,
+                "robustness": 100.0
+              },
+              "all": {
+                "accuracy": 67.5,
+                "cost": 0.0005,
+                "robustness": 100.0
+              }
+            }
+          },
+          "Sports, games and entertainment": {
+            "metrics": {
+              "easy": {
+                "accuracy": 98.6,
+                "cost": 0.0005,
+                "robustness": 50.0
+              },
+              "medium": {
+                "accuracy": 81.0,
+                "cost": 0.0009,
+                "robustness": 100.0
+              },
+              "hard": {
+                "accuracy": 24.2,
+                "cost": 0.0008,
+                "robustness": 100.0
+              },
+              "all": {
+                "accuracy": 76.8,
+                "cost": 0.0007,
+                "robustness": 87.5
+              }
+            }
+          }
+        }
+      },
+      "Computer science, information, and general works": {
+        "metrics": {
+          "easy": {
+            "accuracy": 98.6,
+            "cost": 0.0003,
+            "robustness": 84.6
+          },
+          "medium": {
+            "accuracy": 91.1,
+            "cost": 0.0008,
+            "robustness": 95.2
+          },
+          "hard": {
+            "accuracy": 66.5,
+            "cost": 0.0016,
+            "robustness": 93.3
+          },
+          "all": {
+            "accuracy": 90.5,
+            "cost": 0.0007,
+            "robustness": 90.3
+          }
+        },
+        "subcategories": {
+          "Computer science, knowledge, and systems": {
+            "metrics": {
+              "easy": {
+                "accuracy": 99.0,
+                "cost": 0.0003,
+                "robustness": 69.2
+              },
+              "medium": {
+                "accuracy": 93.9,
+                "cost": 0.0009,
+                "robustness": 94.1
+              },
+              "hard": {
+                "accuracy": 74.2,
+                "cost": 0.0018,
+                "robustness": 92.3
+              },
+              "all": {
+                "accuracy": 91.9,
+                "cost": 0.0008,
+                "robustness": 86.0
+              }
+            }
+          },
+          "Library and information sciences": {
+            "metrics": {
+              "easy": {
+                "accuracy": 97.8,
+                "cost": 0.0003,
+                "robustness": 100.0
+              },
+              "medium": {
+                "accuracy": 78.8,
+                "cost": 0.0003,
+                "robustness": 100.0
+              },
+              "hard": {
+                "accuracy": 22.2,
+                "cost": 0.0003,
+                "robustness": 100.0
+              },
+              "all": {
+                "accuracy": 86.9,
+                "cost": 0.0003,
+                "robustness": 100.0
+              }
+            }
+          }
+        }
+      },
+      "History": {
+        "metrics": {
+          "easy": {
+            "accuracy": 97.9,
+            "cost": 0.0003,
+            "robustness": 52.2
+          },
+          "medium": {
+            "accuracy": 85.3,
+            "cost": 0.0004,
+            "robustness": 66.7
+          },
+          "hard": {
+            "accuracy": 38.3,
+            "cost": 0.0007,
+            "robustness": 80.0
+          },
+          "all": {
+            "accuracy": 82.0,
+            "cost": 0.0004,
+            "robustness": 61.5
+          }
+        },
+        "subcategories": {
+          "Biography and genealogy": {
+            "metrics": {
+              "easy": {
+                "accuracy": 97.6,
+                "cost": 0.0001,
+                "robustness": 50.0
+              },
+              "medium": {
+                "accuracy": 100.0,
+                "cost": 0.0001,
+                "robustness": 0
+              },
+              "hard": {
+                "accuracy": 0.0,
+                "cost": 0.0001,
+                "robustness": 0
+              },
+              "all": {
+                "accuracy": 96.2,
+                "cost": 0.0001,
+                "robustness": 50.0
+              }
+            }
+          },
+          "Geography": {
+            "metrics": {
+              "easy": {
+                "accuracy": 99.1,
+                "cost": 0.0001,
+                "robustness": 37.5
+              },
+              "medium": {
+                "accuracy": 65.5,
+                "cost": 0.0002,
+                "robustness": 100.0
+              },
+              "hard": {
+                "accuracy": 66.7,
+                "cost": 0.0006,
+                "robustness": 0
+              },
+              "all": {
+                "accuracy": 90.0,
+                "cost": 0.0002,
+                "robustness": 44.4
+              }
+            }
+          },
+          "History": {
+            "metrics": {
+              "easy": {
+                "accuracy": 97.3,
+                "cost": 0.0004,
+                "robustness": 63.6
+              },
+              "medium": {
+                "accuracy": 88.5,
+                "cost": 0.0005,
+                "robustness": 60.0
+              },
+              "hard": {
+                "accuracy": 36.0,
+                "cost": 0.0007,
+                "robustness": 80.0
+              },
+              "all": {
+                "accuracy": 78.1,
+                "cost": 0.0005,
+                "robustness": 69.2
+              }
+            }
+          }
+        }
+      },
+      "Language": {
+        "metrics": {
+          "easy": {
+            "accuracy": 88.5,
+            "cost": 0.0002,
+            "robustness": 63.6
+          },
+          "medium": {
+            "accuracy": 49.1,
+            "cost": 0.0005,
+            "robustness": 100.0
+          },
+          "hard": {
+            "accuracy": 61.0,
+            "cost": 0.0006,
+            "robustness": 88.0
+          },
+          "all": {
+            "accuracy": 66.4,
+            "cost": 0.0004,
+            "robustness": 84.4
+          }
+        },
+        "subcategories": {
+          "Language": {
+            "metrics": {
+              "easy": {
+                "accuracy": 88.5,
+                "cost": 0.0002,
+                "robustness": 63.6
+              },
+              "medium": {
+                "accuracy": 49.1,
+                "cost": 0.0005,
+                "robustness": 100.0
+              },
+              "hard": {
+                "accuracy": 61.0,
+                "cost": 0.0006,
+                "robustness": 88.0
+              },
+              "all": {
+                "accuracy": 66.4,
+                "cost": 0.0004,
+                "robustness": 84.4
+              }
+            }
+          }
+        }
+      },
+      "Literature": {
+        "metrics": {
+          "easy": {
+            "accuracy": 100.0,
+            "cost": 0.0002,
+            "robustness": 66.7
+          },
+          "medium": {
+            "accuracy": 83.6,
+            "cost": 0.0004,
+            "robustness": 100.0
+          },
+          "hard": {
+            "accuracy": 44.0,
+            "cost": 0.0006,
+            "robustness": 54.2
+          },
+          "all": {
+            "accuracy": 56.9,
+            "cost": 0.0005,
+            "robustness": 58.6
+          }
+        },
+        "subcategories": {
+          "Literature, rhetoric and criticism": {
+            "metrics": {
+              "easy": {
+                "accuracy": 100.0,
+                "cost": 0.0002,
+                "robustness": 66.7
+              },
+              "medium": {
+                "accuracy": 83.6,
+                "cost": 0.0004,
+                "robustness": 100.0
+              },
+              "hard": {
+                "accuracy": 44.0,
+                "cost": 0.0006,
+                "robustness": 54.2
+              },
+              "all": {
+                "accuracy": 56.9,
+                "cost": 0.0005,
+                "robustness": 58.6
+              }
+            }
+          }
+        }
+      },
+      "Philosophy and psychology": {
+        "metrics": {
+          "easy": {
+            "accuracy": 95.3,
+            "cost": 0.0003,
+            "robustness": 96.3
+          },
+          "medium": {
+            "accuracy": 86.7,
+            "cost": 0.0004,
+            "robustness": 100.0
+          },
+          "hard": {
+            "accuracy": 51.9,
+            "cost": 0.0005,
+            "robustness": 85.7
+          },
+          "all": {
+            "accuracy": 87.7,
+            "cost": 0.0004,
+            "robustness": 95.5
+          }
+        },
+        "subcategories": {
+          "Ethics": {
+            "metrics": {
+              "easy": {
+                "accuracy": 91.9,
+                "cost": 0.0003,
+                "robustness": 100.0
+              },
+              "medium": {
+                "accuracy": 75.3,
+                "cost": 0.0003,
+                "robustness": 100.0
+              },
+              "hard": {
+                "accuracy": 84.6,
+                "cost": 0.0003,
+                "robustness": 100.0
+              },
+              "all": {
+                "accuracy": 86.6,
+                "cost": 0.0003,
+                "robustness": 100.0
+              }
+            }
+          },
+          "Philosophical logic": {
+            "metrics": {
+              "easy": {
+                "accuracy": 98.5,
+                "cost": 0.0004,
+                "robustness": 100.0
+              },
+              "medium": {
+                "accuracy": 97.4,
+                "cost": 0.0005,
+                "robustness": 100.0
+              },
+              "hard": {
+                "accuracy": 80.0,
+                "cost": 0.0007,
+                "robustness": 0
+              },
+              "all": {
+                "accuracy": 97.2,
+                "cost": 0.0005,
+                "robustness": 100.0
+              }
+            }
+          },
+          "Philosophy": {
+            "metrics": {
+              "easy": {
+                "accuracy": 97.3,
+                "cost": 0.0003,
+                "robustness": 100.0
+              },
+              "medium": {
+                "accuracy": 90.0,
+                "cost": 0.0004,
+                "robustness": 100.0
+              },
+              "hard": {
+                "accuracy": 48.9,
+                "cost": 0.0007,
+                "robustness": 66.7
+              },
+              "all": {
+                "accuracy": 77.0,
+                "cost": 0.0005,
+                "robustness": 87.5
+              }
+            }
+          },
+          "Psychology": {
+            "metrics": {
+              "easy": {
+                "accuracy": 98.3,
+                "cost": 0.0003,
+                "robustness": 83.3
+              },
+              "medium": {
+                "accuracy": 95.8,
+                "cost": 0.0004,
+                "robustness": 0
+              },
+              "hard": {
+                "accuracy": 27.8,
+                "cost": 0.0003,
+                "robustness": 100.0
+              },
+              "all": {
+                "accuracy": 90.9,
+                "cost": 0.0003,
+                "robustness": 87.5
+              }
+            }
+          }
+        }
+      },
+      "Science": {
+        "metrics": {
+          "easy": {
+            "accuracy": 98.7,
+            "cost": 0.0004,
+            "robustness": 94.9
+          },
+          "medium": {
+            "accuracy": 84.3,
+            "cost": 0.0006,
+            "robustness": 100.0
+          },
+          "hard": {
+            "accuracy": 27.3,
+            "cost": 0.0008,
+            "robustness": 55.6
+          },
+          "all": {
+            "accuracy": 84.4,
+            "cost": 0.0005,
+            "robustness": 91.3
+          }
+        },
+        "subcategories": {
+          "Animals (Zoology)": {
+            "metrics": {
+              "easy": {
+                "accuracy": 100.0,
+                "cost": 0.0002,
+                "robustness": 100.0
+              },
+              "medium": {
+                "accuracy": 80.0,
+                "cost": 0.0003,
+                "robustness": 0
+              },
+              "hard": {
+                "accuracy": 0,
+                "cost": 0,
+                "robustness": 0
+              },
+              "all": {
+                "accuracy": 96.0,
+                "cost": 0.0002,
+                "robustness": 100.0
+              }
+            }
+          },
+          "Biology": {
+            "metrics": {
+              "easy": {
+                "accuracy": 100.0,
+                "cost": 0.0004,
+                "robustness": 100.0
+              },
+              "medium": {
+                "accuracy": 94.1,
+                "cost": 0.0005,
+                "robustness": 0
+              },
+              "hard": {
+                "accuracy": 33.3,
+                "cost": 0.0004,
+                "robustness": 0
+              },
+              "all": {
+                "accuracy": 95.1,
+                "cost": 0.0004,
+                "robustness": 100.0
+              }
+            }
+          },
+          "Chemistry": {
+            "metrics": {
+              "easy": {
+                "accuracy": 100.0,
+                "cost": 0.0004,
+                "robustness": 100.0
+              },
+              "medium": {
+                "accuracy": 91.2,
+                "cost": 0.0006,
+                "robustness": 100.0
+              },
+              "hard": {
+                "accuracy": 15.4,
+                "cost": 0.0005,
+                "robustness": 0
+              },
+              "all": {
+                "accuracy": 84.4,
+                "cost": 0.0005,
+                "robustness": 100.0
+              }
+            }
+          },
+          "Earth sciences and geology": {
+            "metrics": {
+              "easy": {
+                "accuracy": 98.8,
+                "cost": 0.0003,
+                "robustness": 87.5
+              },
+              "medium": {
+                "accuracy": 69.5,
+                "cost": 0.0003,
+                "robustness": 100.0
+              },
+              "hard": {
+                "accuracy": 30.8,
+                "cost": 0.0004,
+                "robustness": 0.0
+              },
+              "all": {
+                "accuracy": 90.9,
+                "cost": 0.0003,
+                "robustness": 86.7
+              }
+            }
+          },
+          "Mathematics": {
+            "metrics": {
+              "easy": {
+                "accuracy": 97.7,
+                "cost": 0.0004,
+                "robustness": 100.0
+              },
+              "medium": {
+                "accuracy": 86.4,
+                "cost": 0.0007,
+                "robustness": 100.0
+              },
+              "hard": {
+                "accuracy": 36.0,
+                "cost": 0.0014,
+                "robustness": 100.0
+              },
+              "all": {
+                "accuracy": 83.9,
+                "cost": 0.0007,
+                "robustness": 100.0
+              }
+            }
+          },
+          "Physics": {
+            "metrics": {
+              "easy": {
+                "accuracy": 97.7,
+                "cost": 0.0003,
+                "robustness": 100.0
+              },
+              "medium": {
+                "accuracy": 90.5,
+                "cost": 0.0006,
+                "robustness": 100.0
+              },
+              "hard": {
+                "accuracy": 45.5,
+                "cost": 0.0004,
+                "robustness": 0
+              },
+              "all": {
+                "accuracy": 88.7,
+                "cost": 0.0005,
+                "robustness": 100.0
+              }
+            }
+          },
+          "Science": {
+            "metrics": {
+              "easy": {
+                "accuracy": 100.0,
+                "cost": 0.0002,
+                "robustness": 80.0
+              },
+              "medium": {
+                "accuracy": 72.0,
+                "cost": 0.0002,
+                "robustness": 0
+              },
+              "hard": {
+                "accuracy": 11.9,
+                "cost": 0.0002,
+                "robustness": 0.0
+              },
+              "all": {
+                "accuracy": 48.2,
+                "cost": 0.0002,
+                "robustness": 50.0
+              }
+            }
+          }
+        }
+      },
+      "Social Science": {
+        "metrics": {
+          "easy": {
+            "accuracy": 97.7,
+            "cost": 0.0004,
+            "robustness": 77.8
+          },
+          "medium": {
+            "accuracy": 79.1,
+            "cost": 0.0006,
+            "robustness": 91.7
+          },
+          "hard": {
+            "accuracy": 26.2,
+            "cost": 0.0007,
+            "robustness": 85.7
+          },
+          "all": {
+            "accuracy": 75.7,
+            "cost": 0.0005,
+            "robustness": 83.8
+          }
+        },
+        "subcategories": {
+          "Economics": {
+            "metrics": {
+              "easy": {
+                "accuracy": 97.3,
+                "cost": 0.0004,
+                "robustness": 83.3
+              },
+              "medium": {
+                "accuracy": 81.0,
+                "cost": 0.0006,
+                "robustness": 100.0
+              },
+              "hard": {
+                "accuracy": 23.8,
+                "cost": 0.0008,
+                "robustness": 100.0
+              },
+              "all": {
+                "accuracy": 77.2,
+                "cost": 0.0006,
+                "robustness": 90.5
+              }
+            }
+          },
+          "Law": {
+            "metrics": {
+              "easy": {
+                "accuracy": 98.5,
+                "cost": 0.0005,
+                "robustness": 66.7
+              },
+              "medium": {
+                "accuracy": 77.8,
+                "cost": 0.0005,
+                "robustness": 100.0
+              },
+              "hard": {
+                "accuracy": 36.7,
+                "cost": 0.0005,
+                "robustness": 100.0
+              },
+              "all": {
+                "accuracy": 78.5,
+                "cost": 0.0005,
+                "robustness": 88.9
+              }
+            }
+          },
+          "Social problems": {
+            "metrics": {
+              "easy": {
+                "accuracy": 97.9,
+                "cost": 0.0,
+                "robustness": 66.7
+              },
+              "medium": {
+                "accuracy": 33.3,
+                "cost": 0.0001,
+                "robustness": 0
+              },
+              "hard": {
+                "accuracy": 0.0,
+                "cost": 0.0001,
+                "robustness": 100.0
+              },
+              "all": {
+                "accuracy": 80.3,
+                "cost": 0.0001,
+                "robustness": 75.0
+              }
+            }
+          },
+          "Social sciences, sociology, and anthropology": {
+            "metrics": {
+              "easy": {
+                "accuracy": 100.0,
+                "cost": 0.0001,
+                "robustness": 0
+              },
+              "medium": {
+                "accuracy": 88.9,
+                "cost": 0.0006,
+                "robustness": 50.0
+              },
+              "hard": {
+                "accuracy": 26.5,
+                "cost": 0.0008,
+                "robustness": 0.0
+              },
+              "all": {
+                "accuracy": 50.9,
+                "cost": 0.0007,
+                "robustness": 33.3
+              }
+            }
+          }
+        }
+      },
+      "Technology": {
+        "metrics": {
+          "easy": {
+            "accuracy": 96.5,
+            "cost": 0.0003,
+            "robustness": 60.5
+          },
+          "medium": {
+            "accuracy": 74.3,
+            "cost": 0.0005,
+            "robustness": 90.5
+          },
+          "hard": {
+            "accuracy": 31.8,
+            "cost": 0.0004,
+            "robustness": 85.7
+          },
+          "all": {
+            "accuracy": 82.6,
+            "cost": 0.0004,
+            "robustness": 71.8
+          }
+        },
+        "subcategories": {
+          "Engineering": {
+            "metrics": {
+              "easy": {
+                "accuracy": 97.6,
+                "cost": 0.0005,
+                "robustness": 100.0
+              },
+              "medium": {
+                "accuracy": 89.2,
+                "cost": 0.0008,
+                "robustness": 92.3
+              },
+              "hard": {
+                "accuracy": 61.9,
+                "cost": 0.0009,
+                "robustness": 100.0
+              },
+              "all": {
+                "accuracy": 89.0,
+                "cost": 0.0007,
+                "robustness": 94.7
+              }
+            }
+          },
+          "Management and public relations": {
+            "metrics": {
+              "easy": {
+                "accuracy": 96.7,
+                "cost": 0.0003,
+                "robustness": 100.0
+              },
+              "medium": {
+                "accuracy": 54.5,
+                "cost": 0.0003,
+                "robustness": 100.0
+              },
+              "hard": {
+                "accuracy": 50.0,
+                "cost": 0.0003,
+                "robustness": 0
+              },
+              "all": {
+                "accuracy": 89.0,
+                "cost": 0.0003,
+                "robustness": 100.0
+              }
+            }
+          },
+          "Medicine and health": {
+            "metrics": {
+              "easy": {
+                "accuracy": 96.2,
+                "cost": 0.0002,
+                "robustness": 50.0
+              },
+              "medium": {
+                "accuracy": 64.9,
+                "cost": 0.0003,
+                "robustness": 85.7
+              },
+              "hard": {
+                "accuracy": 20.4,
+                "cost": 0.0003,
+                "robustness": 83.3
+              },
+              "all": {
+                "accuracy": 79.9,
+                "cost": 0.0003,
+                "robustness": 59.6
               }
             }
           }
